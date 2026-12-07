@@ -13,6 +13,10 @@
       student_portal: 'Student Portal',
       faculty_portal: 'Faculty Portal',
       hotline: 'Hotline: 18 46',
+      theme_light: 'Light',
+      theme_dark: 'Dark',
+      msg_theme_dark: 'Dark theme enabled.',
+      msg_theme_light: 'Light theme enabled.',
       a11y_btn: 'Accessibility',
       a11y_text_size: 'Text size:',
       a11y_normal: '100% (Normal)',
@@ -35,27 +39,44 @@
       nav_master: 'Graduate & MBA Programs',
       nav_dual: 'Dual Degree Programs',
       nav_news: 'News',
+      nav_audit_slider: 'Audit Slider',
+      nav_videos: 'Student Videos',
       nav_announcements: 'Announcements',
       nav_contact: 'Contact',
       search_label: 'Search website',
       search_placeholder: 'Search faculties, news...',
       search_btn: 'Search',
       search_clear: 'Clear search',
+      hero_eyebrow: 'EXCELLENCE IN ECONOMICS, INNOVATION & LEADERSHIP',
       hero_title: 'Azerbaijan State University of Economics (UNEC)',
-      hero_lead: 'Conducting high-quality research, delivering education, and providing inclusive social services grounded in universal values for the nation and humanity.',
+      hero_lead: 'Conducting high-quality research, delivering world-class education, and advancing inclusive academic opportunities grounded in universal values.',
       hero_cta_faculties: 'Explore Faculties',
-      hero_cta_announcements: 'Latest Announcements & Admissions',
-      quick_title: 'Quick Links for Students & Applicants',
-      quick_portal: 'Student Personal Account',
-      quick_bachelor: 'Undergraduate Admission Rules',
-      quick_dual: 'Dual Degree Programs (9 programs)',
-      quick_hotline: '18 46 Hotline & Support',
+      hero_cta_announcements: 'Admissions & Announcements',
+      callout1_title: 'Studying at UNEC',
+      callout1_desc: 'Discover 13 faculties and specialized schools offering programs in Azerbaijani, English, Turkish, and Russian.',
+      callout1_link: 'Browse Academic Programs →',
+      callout2_title: 'Dual Degrees & Global Mobility',
+      callout2_desc: 'Earn internationally recognized diplomas across 9 dual-degree partnerships with leading universities.',
+      callout2_link: 'Explore Dual Degrees →',
       stats_heading: 'UNEC Key Figures',
       stat_faculties: 'Faculties',
       stat_departments: 'Departments',
       stat_dual: 'Dual degree programs',
       stat_staff: 'Academic staff',
       stat_students: 'Students',
+      news_title: 'In Focus: Research & University News',
+      news_desc: 'Featured academic stories, international conferences, and research highlights from UNEC.',
+      audit_slider_title: 'Previous Site Audit: 8 Critical Problems Solved',
+      audit_slider_desc: 'Slide through the exact accessibility and usability issues found on the original unec.edu.az/az platform and how they were fixed here.',
+      audit_before_label: 'BEFORE (unec.edu.az/az)',
+      audit_after_label: 'AFTER (Redesigned UNEC)',
+      audit_slide_of: (i, total) => `Issue ${i} / ${total}`,
+      msg_audit_changed: (title, i, total) => `Issue ${i} of ${total}: ${title}.`,
+      videos_title: 'Student Voices — UNEC Video Gallery',
+      videos_desc: 'Watch real testimonials from UNEC local and international students, with full accessible transcripts.',
+      video_prev: '← Previous',
+      video_next: 'Next →',
+      testi_btn: 'Read Video Transcript',
       faculties_title: 'Faculties & Academic Centers',
       faculties_desc: 'Filter by academic area or visit the respective faculty portal for curriculum details.',
       filter_all: 'All (13)',
@@ -73,14 +94,9 @@
       badge_grad: 'Graduate',
       badge_mba: 'MBA',
       badge_ext: 'Continuing Ed',
-      news_title: 'University News',
-      news_desc: 'Latest academic updates, conferences, and research highlights from UNEC.',
       events_title: 'Announcements & Upcoming Events',
       events_desc: 'Internship programs, academic resources, and international conferences.',
       badge_announcement: 'Announcement',
-      testi_title: 'Student Voices',
-      testi_desc: 'Stories and experiences from our local and international students, complete with full text transcripts.',
-      testi_btn: 'Read Video Transcript',
       partners_title: 'International Partners',
       partners_desc: 'Global universities and institutions collaborating with UNEC.',
       modal_close: 'Close',
@@ -102,6 +118,7 @@
       msg_search_results: (q, n) => `${n} result(s) found for "${q}".`,
       msg_search_cleared: 'Search filter cleared.',
       msg_faculties_shown: (n) => `Showing ${n} faculties or schools.`,
+      msg_video_changed: (name, i, total) => `Showing video ${i} of ${total}: ${name}.`,
       msg_a11y_open: 'Accessibility toolbar opened.',
       msg_a11y_closed: 'Accessibility toolbar closed.',
       msg_scale: (p) => `Text size set to ${p} percent.`,
@@ -123,6 +140,10 @@
       student_portal: 'Tələbə kabineti',
       faculty_portal: 'Müəllim kabineti',
       hotline: 'Qaynar xətt: 18 46',
+      theme_light: 'Ağ',
+      theme_dark: 'Qara',
+      msg_theme_dark: 'Qara tema aktivləşdirildi.',
+      msg_theme_light: 'Ağ tema aktivləşdirildi.',
       a11y_btn: 'Əlçatanlıq',
       a11y_text_size: 'Mətn ölçüsü:',
       a11y_normal: '100% (Normal)',
@@ -145,27 +166,44 @@
       nav_master: 'Magistratura və MBA',
       nav_dual: 'İkili diplom proqramları',
       nav_news: 'Xəbərlər',
+      nav_audit_slider: 'Audit Slayderi',
+      nav_videos: 'Tələbə Videoları',
       nav_announcements: 'Elanlar',
       nav_contact: 'Əlaqə',
       search_label: 'Saytda axtarış sözü',
       search_placeholder: 'Fakültə, xəbər axtar...',
       search_btn: 'Axtar',
       search_clear: 'Axtarışı təmizlə',
+      hero_eyebrow: 'İQTİSADİYYAT, İNNOVASİYA VƏ LİDERLİKDƏ MÜTƏRƏQQİ TƏHSİL',
       hero_title: 'Azərbaycan Dövlət İqtisad Universiteti (UNEC)',
       hero_lead: 'Ölkə və insanlıq naminə universal dəyərlərə əsaslanaraq, yüksək keyfiyyətli tədqiqatlar aparmaq, təhsil vermək və inklüziv sosial xidmətlər göstərmək.',
       hero_cta_faculties: 'Fakültələri araşdır',
-      hero_cta_announcements: 'Son elanlar və qəbul',
-      quick_title: 'Tələbə və Abituriyentlər üçün Sürətli Keçidlər',
-      quick_portal: 'Tələbə Şəxsi Kabineti',
-      quick_bachelor: 'Bakalavriat Qəbul Qaydaları',
-      quick_dual: 'İkili Diplom Proqramları (9 proqram)',
-      quick_hotline: '18 46 Qaynar Xətt və Dəstək',
+      hero_cta_announcements: 'Qəbul və Elanlar',
+      callout1_title: 'UNEC-də Təhsil',
+      callout1_desc: 'Azərbaycan, ingilis, türk və rus dillərində tədris olunan 13 fakültə və ixtisaslaşmış məktəbi kəşf edin.',
+      callout1_link: 'Tədris Proqramlarına Bax →',
+      callout2_title: 'İkili Diplom və Qlobal İmkanlar',
+      callout2_desc: 'Aparıcı xarici universitetlərlə 9 ikili diplom proqramı çərçivəsində beynəlxalq diplom əldə edin.',
+      callout2_link: 'İkili Diplom Proqramları →',
       stats_heading: 'UNEC Əsas Göstəriciləri',
       stat_faculties: 'Fakültələr',
       stat_departments: 'Kafedralar',
       stat_dual: 'İkili diplom proqramı',
       stat_staff: 'Professor-müəllim heyəti',
       stat_students: 'Tələbə sayı',
+      news_title: 'Fokusda: Tədqiqat və Universitet Xəbərləri',
+      news_desc: 'UNEC-dən seçilmiş akademik xəbərlər, beynəlxalq konfranslar və elmi tədqiqatlar.',
+      audit_slider_title: 'Əvvəlki Saytın Auditi: Həll Edilmiş 8 Kritik Problem',
+      audit_slider_desc: 'Orijinal unec.edu.az/az saytında aşkar edilmiş əsas əlçatanlıq və istifadə rahatlığı problemlərini və bu versiyadakı həlləri slayderlə izləyin.',
+      audit_before_label: 'ƏVVƏL (unec.edu.az/az)',
+      audit_after_label: 'SONRA (Yenidən Dizayn)',
+      audit_slide_of: (i, total) => `Problem ${i} / ${total}`,
+      msg_audit_changed: (title, i, total) => `${total} problemdən ${i}-ci: ${title}.`,
+      videos_title: 'Tələbələrimizin Fikirləri — Video Qalereya',
+      videos_desc: 'Yerli və beynəlxalq UNEC tələbələrinin real video müsahibələri və tam mətn transkriptləri.',
+      video_prev: '← Əvvəlki',
+      video_next: 'Növbəti →',
+      testi_btn: 'Video Transkripti Oxu',
       faculties_title: 'Fakültələr və Tədris Mərkəzləri',
       faculties_desc: 'İstiqamətə görə süzgəcdən keçirin və ya ətraflı məlumat üçün müvafiq fakültə səhifəsinə keçin.',
       filter_all: 'Hamısı (13)',
@@ -183,14 +221,9 @@
       badge_grad: 'Magistratura',
       badge_mba: 'MBA',
       badge_ext: 'Əlavə Təhsil',
-      news_title: 'Universitet Xəbərləri',
-      news_desc: 'UNEC-dən ən son akademik yeniliklər, konfranslar və tədqiqat xəbərləri.',
       events_title: 'Elanlar və Qarşıdakı Tədbirlər',
       events_desc: 'Təcrübə proqramları, akademik resurslar və beynəlxalq tədbirlər.',
       badge_announcement: 'Elan',
-      testi_title: 'Tələbələrimizin Fikirləri',
-      testi_desc: 'Yerli və beynəlxalq tələbələrimizin təhsil təcrübələri və tam video transkriptləri.',
-      testi_btn: 'Video Transkripti Oxu',
       partners_title: 'Beynəlxalq Tərəfdaşlar',
       partners_desc: 'UNEC ilə əməkdaşlıq edən qlobal universitetlər və təşkilatlar.',
       modal_close: 'Bağla',
@@ -212,6 +245,7 @@
       msg_search_results: (q, n) => `"${q}" sorğusu üzrə ${n} nəticə tapıldı.`,
       msg_search_cleared: 'Axtarış filtri təmizləndi.',
       msg_faculties_shown: (n) => `${n} fakültə və ya məktəb göstərilir.`,
+      msg_video_changed: (name, i, total) => `${total} videodan ${i}-ci göstərilir: ${name}.`,
       msg_a11y_open: 'Əlçatanlıq paneli açıldı.',
       msg_a11y_closed: 'Əlçatanlıq paneli bağlandı.',
       msg_scale: (p) => `Mətn ölçüsü ${p} faizə ayarlandı.`,
@@ -233,6 +267,10 @@
       student_portal: 'Кабинет студента',
       faculty_portal: 'Кабинет преподавателя',
       hotline: 'Горячая линия: 18 46',
+      theme_light: 'Светлая',
+      theme_dark: 'Тёмная',
+      msg_theme_dark: 'Тёмная тема включена.',
+      msg_theme_light: 'Светлая тема включена.',
       a11y_btn: 'Доступность',
       a11y_text_size: 'Размер текста:',
       a11y_normal: '100% (Обычный)',
@@ -255,27 +293,44 @@
       nav_master: 'Магистратура и MBA',
       nav_dual: 'Программы двойного диплома',
       nav_news: 'Новости',
+      nav_audit_slider: 'Слайдер аудита',
+      nav_videos: 'Видео студентов',
       nav_announcements: 'Объявления',
       nav_contact: 'Контакты',
       search_label: 'Поиск по сайту',
       search_placeholder: 'Поиск факультетов, новостей...',
       search_btn: 'Найти',
       search_clear: 'Очистить поиск',
+      hero_eyebrow: 'ПЕРЕДОВОЕ ОБРАЗОВАНИЕ В ЭКОНОМИКЕ И ИННОВАЦИЯХ',
       hero_title: 'Азербайджанский Государственный Экономический Университет (UNEC)',
       hero_lead: 'Проведение качественных научных исследований, предоставление образования и инклюзивных социальных услуг на основе универсальных ценностей.',
       hero_cta_faculties: 'Смотреть факультеты',
       hero_cta_announcements: 'Объявления и приём',
-      quick_title: 'Быстрые ссылки для студентов и абитуриентов',
-      quick_portal: 'Личный кабинет студента',
-      quick_bachelor: 'Правила приёма в бакалавриат',
-      quick_dual: 'Программы двойного диплома (9 программ)',
-      quick_hotline: 'Горячая линия 18 46',
+      callout1_title: 'Обучение в UNEC',
+      callout1_desc: '13 факультетов и школ с обучением на азербайджанском, английском, турецком и русском языках.',
+      callout1_link: 'Смотреть программы →',
+      callout2_title: 'Двойные дипломы и мобильность',
+      callout2_desc: 'Получите международный диплом в рамках 9 программ двойного диплома с ведущими вузами.',
+      callout2_link: 'Программы двойного диплома →',
       stats_heading: 'Ключевые показатели UNEC',
       stat_faculties: 'Факультеты',
       stat_departments: 'Кафедры',
       stat_dual: 'Программы двойного диплома',
       stat_staff: 'Профессорско-преподавательский состав',
       stat_students: 'Студенты',
+      news_title: 'В фокусе: Исследования и новости UNEC',
+      news_desc: 'Ключевые академические события, конференции и научные публикации.',
+      audit_slider_title: 'Аудит старого сайта: 8 решённых проблем',
+      audit_slider_desc: 'Пролистайте ключевые проблемы доступности на оригинальном сайте unec.edu.az/az и их решения в новой версии.',
+      audit_before_label: 'ДО (unec.edu.az/az)',
+      audit_after_label: 'ПОСЛЕ (Новый UNEC)',
+      audit_slide_of: (i, total) => `Проблема ${i} / ${total}`,
+      msg_audit_changed: (title, i, total) => `Проблема ${i} из ${total}: ${title}.`,
+      videos_title: 'Голоса студентов — Видеогалерея UNEC',
+      videos_desc: 'Реальные видеоотзывы студентов UNEC с полными текстовыми транскриптами.',
+      video_prev: '← Назад',
+      video_next: 'Вперёд →',
+      testi_btn: 'Читать транскрипт видео',
       faculties_title: 'Факультеты и учебные центры',
       faculties_desc: 'Фильтруйте по направлению или перейдите на страницу факультета.',
       filter_all: 'Все (13)',
@@ -293,14 +348,9 @@
       badge_grad: 'Магистратура',
       badge_mba: 'MBA',
       badge_ext: 'Доп. образование',
-      news_title: 'Новости университета',
-      news_desc: 'Актуальные академические новости, конференции и исследования UNEC.',
       events_title: 'Объявления и предстоящие события',
       events_desc: 'Стажировки, академические ресурсы и международные конференции.',
       badge_announcement: 'Объявление',
-      testi_title: 'Отзывы студентов',
-      testi_desc: 'Истории наших студентов с полными текстовыми транскриптами.',
-      testi_btn: 'Читать транскрипт видео',
       partners_title: 'Международные партнёры',
       partners_desc: 'Университеты и организации, сотрудничающие с UNEC.',
       modal_close: 'Закрыть',
@@ -322,6 +372,7 @@
       msg_search_results: (q, n) => `Найдено результатов по запросу "${q}": ${n}.`,
       msg_search_cleared: 'Фильтр поиска сброшен.',
       msg_faculties_shown: (n) => `Показано факультетов: ${n}.`,
+      msg_video_changed: (name, i, total) => `Видео ${i} из ${total}: ${name}.`,
       msg_a11y_open: 'Панель доступности открыта.',
       msg_a11y_closed: 'Панель доступности закрыта.',
       msg_scale: (p) => `Размер текста установлен на ${p}%.`,
@@ -343,6 +394,10 @@
       student_portal: 'Öğrenci Portalı',
       faculty_portal: 'Akademisyen Portalı',
       hotline: 'Danışma Hattı: 18 46',
+      theme_light: 'Açık',
+      theme_dark: 'Koyu',
+      msg_theme_dark: 'Koyu tema etkinleştirildi.',
+      msg_theme_light: 'Açık tema etkinleştirildi.',
       a11y_btn: 'Erişilebilirlik',
       a11y_text_size: 'Metin boyutu:',
       a11y_normal: '100% (Normal)',
@@ -365,27 +420,44 @@
       nav_master: 'Yüksek Lisans ve MBA',
       nav_dual: 'Çift Diploma Programları',
       nav_news: 'Haberler',
+      nav_audit_slider: 'Denetim Slaydı',
+      nav_videos: 'Öğrenci Videoları',
       nav_announcements: 'Duyurular',
       nav_contact: 'İletişim',
       search_label: 'Sitede ara',
       search_placeholder: 'Fakülte, haber ara...',
       search_btn: 'Ara',
       search_clear: 'Aramayı temizle',
+      hero_eyebrow: 'EKONOMİ, İNOVASYON VE LİDERLİKTE MÜKEMMELİYET',
       hero_title: 'Azerbaycan Devlet Ekonomi Üniversitesi (UNEC)',
       hero_lead: 'Evrensel değerlere dayanarak yüksek kaliteli araştırmalar yürütmek, eğitim vermek ve kapsayıcı sosyal hizmetler sunmak.',
       hero_cta_faculties: 'Fakülteleri İncele',
       hero_cta_announcements: 'Duyurular ve Başvuru',
-      quick_title: 'Öğrenci ve Adaylar İçin Hızlı Bağlantılar',
-      quick_portal: 'Öğrenci Kişisel Portalı',
-      quick_bachelor: 'Lisans Başvuru Koşulları',
-      quick_dual: 'Çift Diploma Programları (9 program)',
-      quick_hotline: '18 46 Danışma Hattı',
+      callout1_title: 'UNEC’te Eğitim',
+      callout1_desc: 'Azerbaycanca, İngilizce, Türkçe ve Rusça eğitim veren 13 fakülte ve yüksekokulu keşfedin.',
+      callout1_link: 'Programları İncele →',
+      callout2_title: 'Çift Diploma ve Küresel Değişim',
+      callout2_desc: 'Önde gelen üniversitelerle 9 çift diploma programı kapsamında uluslararası diploma kazanın.',
+      callout2_link: 'Çift Diploma Programları →',
       stats_heading: 'UNEC Temel Göstergeleri',
       stat_faculties: 'Fakülte',
       stat_departments: 'Bölüm',
       stat_dual: 'Çift diploma programı',
       stat_staff: 'Akademik kadro',
       stat_students: 'Öğrenci sayısı',
+      news_title: 'Odakta: Araştırma ve Üniversite Haberleri',
+      news_desc: 'UNEC’ten öne çıkan akademik haberler, konferanslar ve araştırmalar.',
+      audit_slider_title: 'Önceki Site Denetimi: Çözülen 8 Kritik Sorun',
+      audit_slider_desc: 'Orijinal unec.edu.az/az sitesinde tespit edilen erişilebilirlik sorunlarını ve bu tasarımdaki çözümlerini inceleyin.',
+      audit_before_label: 'ÖNCE (unec.edu.az/az)',
+      audit_after_label: 'SONRA (Yeni UNEC)',
+      audit_slide_of: (i, total) => `Sorun ${i} / ${total}`,
+      msg_audit_changed: (title, i, total) => `${total} sorundan ${i}.: ${title}.`,
+      videos_title: 'Öğrenci Görüşleri — UNEC Video Galerisi',
+      videos_desc: 'Yerel ve uluslararası UNEC öğrencilerinin gerçek video röportajları ve tam metin dökümleri.',
+      video_prev: '← Önceki',
+      video_next: 'Sonraki →',
+      testi_btn: 'Video Dökümünü Oku',
       faculties_title: 'Fakülteler ve Eğitim Merkezleri',
       faculties_desc: 'Alana göre filtreleyin veya detaylı bilgi için ilgili fakülte sayfasına gidin.',
       filter_all: 'Tümü (13)',
@@ -403,14 +475,9 @@
       badge_grad: 'Yüksek Lisans',
       badge_mba: 'MBA',
       badge_ext: 'Sürekli Eğitim',
-      news_title: 'Üniversite Haberleri',
-      news_desc: 'UNEC’ten en güncel akademik haberler, konferanslar ve araştırmalar.',
       events_title: 'Duyurular ve Yaklaşan Etkinlikler',
       events_desc: 'Staj programları, akademik kaynaklar ve uluslararası konferanslar.',
       badge_announcement: 'Duyuru',
-      testi_title: 'Öğrenci Görüşleri',
-      testi_desc: 'Yerel ve uluslararası öğrencilerimizin deneyimleri ve tam metin dökümleri.',
-      testi_btn: 'Video Dökümünü Oku',
       partners_title: 'Uluslararası Ortaklar',
       partners_desc: 'UNEC ile iş birliği yapan küresel üniversiteler ve kurumlar.',
       modal_close: 'Kapat',
@@ -432,6 +499,7 @@
       msg_search_results: (q, n) => `"${q}" araması için ${n} sonuç bulundu.`,
       msg_search_cleared: 'Arama filtresi temizlendi.',
       msg_faculties_shown: (n) => `${n} fakülte veya okul gösteriliyor.`,
+      msg_video_changed: (name, i, total) => `${total} videodan ${i}. gösteriliyor: ${name}.`,
       msg_a11y_open: 'Erişilebilirlik paneli açıldı.',
       msg_a11y_closed: 'Erişilebilirlik paneli kapatıldı.',
       msg_scale: (p) => `Metin boyutu yüzde ${p} olarak ayarlandı.`,
@@ -454,458 +522,192 @@
     { id: 'students', target: 20000, suffix: '', formatComma: true, labelKey: 'stat_students' }
   ];
 
-  const FACULTIES_DATA = [
+  const AUDIT_SLIDES_DATA = [
     {
-      id: 'ise',
-      category: 'international',
-      badgeKey: 'badge_intl',
-      url: 'https://ise.unec.edu.az/',
+      id: 'p1',
+      wcag: 'WCAG 1.1.1 Non-text Content (Level A)',
       title: {
-        en: 'International School of Economics (ISE)',
-        az: 'Beynəlxalq İqtisadiyyat Məktəbi (ISE)',
-        ru: 'Международная школа экономики (ISE)',
-        tr: 'Uluslararası Ekonomi Okulu (ISE)'
+        en: '65 of 98 Images Had Empty Alt Text',
+        az: '98 Şəkildən 65-də Alternativ Mətn (alt="") Boş İdi',
+        ru: 'У 65 из 98 изображений был пустой атрибут alt=""',
+        tr: '98 Görselin 65’inde Alternatif Metin (alt="") Boştu'
       },
-      desc: {
-        en: 'English-taught undergraduate programs offering dual degrees and international exchange.',
-        az: 'Tədrisi tam ingilis dilində aparılan, ikili diplom və mübadilə imkanları təqdim edən fakültə.',
-        ru: 'Программы бакалавриата на английском языке с возможностью двойного диплома и обмена.',
-        tr: 'İngilizce eğitim veren, çift diploma ve uluslararası değişim sunan fakülte.'
+      before: {
+        en: 'News cards, announcements, slider banners, and partner logos on unec.edu.az/az used empty alt="" attributes, leaving screen readers completely blind to visual content.',
+        az: 'unec.edu.az/az saytındakı xəbərlər, elanlar, slayd bannerləri və tərəfdaş loqoları boş alt="" ilə verildiyi üçün ekran oxuyucular məzmunu oxuya bilmirdi.',
+        ru: 'Карточки новостей, объявления и логотипы партнёров имели пустой alt="", из-за чего скринридеры не озвучивали контент.',
+        tr: 'Haber kartları, duyurular ve ortak logolarında boş alt="" kullanıldığı için ekran okuyucular içeriği okuyamıyordu.'
       },
-      cta: {
-        en: 'Explore International School of Economics',
-        az: 'Beynəlxalq İqtisadiyyat Məktəbi haqqında ətraflı',
-        ru: 'Подробнее о Международной школе экономики',
-        tr: 'Uluslararası Ekonomi Okulunu İncele'
+      after: {
+        en: 'Every logo, image, and card has descriptive alt text and real HTML text headings, making 100% of news and partner links readable.',
+        az: 'Hər bir loqo və şəkil təsviri alt mətni ilə təmin edilib, xəbər və elanlar isə real HTML mətni kimi təqdim olunur.',
+        ru: 'Все логотипы и изображения снабжены описательным alt-текстом, а новости представлены полноценным HTML-текстом.',
+        tr: 'Tüm logolar ve görseller açıklayıcı alt metinlere ve gerçek HTML metin başlıklarına kavuşturuldu.'
       }
     },
     {
-      id: 'digital',
-      category: 'tech',
-      badgeKey: 'badge_tech',
-      url: 'https://regemsal.unec.edu.az/',
+      id: 'p2',
+      wcag: 'WCAG 2.4.4 Link Purpose (Level A)',
       title: {
-        en: 'Faculty of Digital Economy',
-        az: 'Rəqəmsal İqtisadiyyat Fakültəsi',
-        ru: 'Факультет цифровой экономики',
-        tr: 'Dijital Ekonomi Fakültesi'
+        en: '53 Links Contained Only Icons or Images',
+        az: '53 Keçid Yalnız İkon və ya Şəkildən İbarət İdi',
+        ru: '53 ссылки содержали только иконки или изображения',
+        tr: '53 Bağlantı Yalnızca İkon veya Görsel İçeriyordu'
       },
-      desc: {
-        en: 'Information technology, data analytics, cybersecurity, and digital management programs.',
-        az: 'İnformasiya texnologiyaları, data analitikası, kibertəhlükəsizlik və rəqəmsal idarəetmə ixtisasları.',
-        ru: 'Информационные технологии, аналитика данных, кибербезопасность и цифровое управление.',
-        tr: 'Bilgi teknolojileri, veri analitiği, siber güvenlik ve dijital yönetim programları.'
+      before: {
+        en: '53 <a> elements wrapped only an <img> or icon without visible text or aria-label, causing screen readers to announce raw URLs.',
+        az: '53 ədəd <a> teqi daxilində görünən mətn və ya aria-label olmadığı üçün ekran oxuyucular onları xam URL kimi səsləndirirdi.',
+        ru: '53 ссылки не имели видимого текста или aria-label, и программы чтения с экрана зачитывали их как сырые URL.',
+        tr: '53 bağlantıda görünür metin veya aria-label olmadığı için ekran okuyucular ham URL okuyordu.'
       },
-      cta: {
-        en: 'Explore Faculty of Digital Economy',
-        az: 'Rəqəmsal İqtisadiyyat Fakültəsi haqqında ətraflı',
-        ru: 'Подробнее о факультете цифровой экономики',
-        tr: 'Dijital Ekonomi Fakültesini İncele'
+      after: {
+        en: 'Every navigation, partner, and article link carries clear, unique, descriptive link text.',
+        az: 'Bütün naviqasiya, tərəfdaş və xəbər keçidləri aydın və mənalı mətn etiketi ilə təmin edilib.',
+        ru: 'Каждая ссылка навигации, партнёров и новостей имеет понятный описательный текст.',
+        tr: 'Her gezinme, ortak ve haber bağlantısı açık ve anlamlı metin etiketine sahiptir.'
       }
     },
     {
-      id: 'finance',
-      category: 'economics',
-      badgeKey: 'badge_econ',
-      url: 'https://unec.edu.az/fakulteler',
+      id: 'p3',
+      wcag: 'WCAG 2.1.1 Keyboard Access (Level A)',
       title: {
-        en: 'Faculty of Finance and Accounting',
-        az: 'Maliyyə və Mühasibat Fakültəsi',
-        ru: 'Факультет финансов и бухгалтерского учёта',
-        tr: 'Finans ve Muhasebe Fakültesi'
+        en: 'Hidden Checkbox Hacks Blocked Keyboard Users',
+        az: 'Gizli Checkbox-lar Klaviatura İstifadəçilərini Bloklayırdı',
+        ru: 'Скрытые чекбоксы блокировали доступ с клавиатуры',
+        tr: 'Gizli Checkbox’lar Klavye Kullanıcılarını Engelliyordu'
       },
-      desc: {
-        en: 'Modern undergraduate training in finance, accounting, auditing, and banking.',
-        az: 'Maliyyə, mühasibat uçotu, audit və bank işi üzrə müasir bakalavr hazırlığı.',
-        ru: 'Современная подготовка в области финансов, учёта, аудита и банковского дела.',
-        tr: 'Finans, muhasebe, denetim ve bankacılık alanlarında modern lisans eğitimi.'
+      before: {
+        en: 'Mobile menu (#menu_toggle) and search (#search__toggle) used display:none checkboxes, making them completely unreachable via the Tab key.',
+        az: 'Mobil menyu və axtarış düymələri display:none (d-none) olan checkbox üzərindən qurulduğu üçün Tab düyməsi ilə açılmırdı.',
+        ru: 'Мобильное меню и поиск работали через скрытые чекбоксы (d-none) и были недоступны с клавиатуры.',
+        tr: 'Mobil menü ve arama display:none checkbox ile yapıldığı için Tab tuşuyla erişilemiyordu.'
       },
-      cta: {
-        en: 'Explore Faculty of Finance and Accounting',
-        az: 'Maliyyə və Mühasibat Fakültəsi haqqında ətraflı',
-        ru: 'Подробнее о факультете финансов',
-        tr: 'Finans ve Muhasebe Fakültesini İncele'
+      after: {
+        en: 'Native <button> controls with aria-expanded, Escape-key closing, and visible 3px gold focus rings work seamlessly with keyboard navigation.',
+        az: 'aria-expanded atributlu native <button> düymələri, Escape ilə bağlama və görünən 3px fokus çərçivəsi əlavə edildi.',
+        ru: 'Нативные кнопки <button> с aria-expanded, закрытием по Escape и чёткой рамкой фокуса работают с клавиатуры.',
+        tr: 'aria-expanded özellikli native <button> kontrolleri, Escape ile kapatma ve belirgin odak halkası eklendi.'
       }
     },
     {
-      id: 'econ',
-      category: 'economics',
-      badgeKey: 'badge_econ',
-      url: 'https://ecom.unec.edu.az/',
+      id: 'p4',
+      wcag: 'WCAG 2.4.1 Bypass Blocks (Level A)',
       title: {
-        en: 'Faculty of Economics and Management',
-        az: 'İqtisadiyyat və İdarəetmə Fakültəsi',
-        ru: 'Факультет экономики и управления',
-        tr: 'Ekonomi ve Yönetim Fakültesi'
+        en: 'Zero <main>, Zero <nav>, and No Skip Link',
+        az: '0 <main>, 0 <nav> və "Əsas Məzmuna Keç" Keçidi Yox İdi',
+        ru: 'Отсутствовали <main>, <nav> и ссылка пропуска',
+        tr: '<main>, <nav> ve "İçeriğe Atla" Bağlantısı Yoktu'
       },
-      desc: {
-        en: 'Macroeconomics, public administration, and sustainable economic development.',
-        az: 'Makroiqtisadiyyat, dövlət və bələdiyyə idarəetməsi və davamlı inkişaf proqramları.',
-        ru: 'Макроэкономика, государственное управление и устойчивое экономическое развитие.',
-        tr: 'Makroekonomi, kamu yönetimi ve sürdürülebilir ekonomik kalkınma programları.'
+      before: {
+        en: 'The original DOM had 0 <main> landmarks, 0 <nav> landmarks, and no skip-to-content link, forcing keyboard users through dozens of header links.',
+        az: 'Orijinal saytda <main> və <nav> nişangahları ümumiyyətlə yox idi və klaviatura istifadəçiləri hər səhifədə bütün menyunu keçməli olurdu.',
+        ru: 'В исходном DOM не было ориентиров <main> и <nav>, а также ссылки пропуска повторяющихся блоков.',
+        tr: 'Orijinal sitede <main> ve <nav> yer işaretleri ile içeriğe atlama bağlantısı bulunmuyordu.'
       },
-      cta: {
-        en: 'Explore Faculty of Economics and Management',
-        az: 'İqtisadiyyat və İdarəetmə Fakültəsi haqqında ətraflı',
-        ru: 'Подробнее о факультете экономики и управления',
-        tr: 'Ekonomi ve Yönetim Fakültesini İncele'
+      after: {
+        en: 'Full semantic HTML5 landmarks (<header>, <nav>, <main>, <footer>) and a keyboard-focusable Skip Link jump straight to content.',
+        az: 'Tam semantik HTML5 nişangahları və fokuslananda görünən Skip Link istifadəçini birbaşa əsas məzmuna aparır.',
+        ru: 'Добавлены семантические ориентиры HTML5 и кнопка быстрого перехода к основному содержанию.',
+        tr: 'Tam semantik HTML5 yer işaretleri ve odaklanabilir İçeriğe Atla bağlantısı eklendi.'
       }
     },
     {
-      id: 'eng',
-      category: 'tech',
-      badgeKey: 'badge_eng',
-      url: 'https://unec.edu.az/fakulteler',
+      id: 'p5',
+      wcag: 'WCAG 1.3.1 Info & Relationships (Level A)',
       title: {
-        en: 'Faculty of Engineering',
-        az: 'Mühəndislik Fakültəsi',
-        ru: 'Инженерный факультет',
-        tr: 'Mühendislik Fakültesi'
+        en: 'Broken Heading Hierarchy (0 <h1> Elements)',
+        az: 'Pozulmuş Başlıq İyerarxiyası (0 ədəd <h1>)',
+        ru: 'Нарушенная иерархия заголовков (0 тегов <h1>)',
+        tr: 'Bozuk Başlık Hiyerarşisi (0 adet <h1>)'
       },
-      desc: {
-        en: 'Food engineering, industrial engineering, materials science, and environmental engineering.',
-        az: 'Qida mühəndisliyi, sənaye mühəndisliyi, materialşünaslıq və ekologiya mühəndisliyi.',
-        ru: 'Пищевая инженерия, промышленная инженерия, материаловедение и экологическая инженерия.',
-        tr: 'Gıda mühendisliği, endüstri mühendisliği, malzeme bilimi ve çevre mühendisliği.'
+      before: {
+        en: 'The page had 0 <h1> tags, empty <h2> tags, and jumped from <h2> directly to <h4> and <h6>, breaking screen reader outline navigation.',
+        az: 'Səhifədə <h1> teqi yox idi, boş <h2> teqləri var idi və <h2>-dən birbaşa <h4> və <h6>-ya atlanırdı.',
+        ru: 'На странице не было <h1>, встречались пустые <h2>, а уровни перескакивали с <h2> на <h4> и <h6>.',
+        tr: 'Sayfada <h1> yoktu, boş <h2> etiketleri vardı ve <h2>’den doğrudan <h4> ve <h6>’ya atlanıyordu.'
       },
-      cta: {
-        en: 'Explore Faculty of Engineering',
-        az: 'Mühəndislik Fakültəsi haqqında ətraflı',
-        ru: 'Подробнее об инженерном факультете',
-        tr: 'Mühendislik Fakültesini İncele'
+      after: {
+        en: 'One clear <h1> in the hero followed by sequential <h2> section headings and <h3> card titles.',
+        az: 'Hero bölməsində tək <h1>, ardınca ardıcıl <h2> bölmə başlıqları və <h3> kart başlıqları qurulub.',
+        ru: 'Чёткая структура: один <h1> в главном блоке, далее последовательные <h2> и <h3>.',
+        tr: 'Hero bölümünde tek <h1>, ardından sıralı <h2> bölüm başlıkları ve <h3> kart başlıkları oluşturuldu.'
       }
     },
     {
-      id: 'design',
-      category: 'tech',
-      badgeKey: 'badge_design',
-      url: 'https://unec.edu.az/fakulteler',
+      id: 'p6',
+      wcag: 'WCAG 3.3.2 Labels or Instructions (Level A)',
       title: {
-        en: 'UNEC School of Design',
-        az: 'UNEC Dizayn Məktəbi',
-        ru: 'Школа дизайна UNEC',
-        tr: 'UNEC Tasarım Okulu'
+        en: 'Unlabeled Search Inputs',
+        az: 'Etiketsiz (<label>-siz) Axtarış Sahələri',
+        ru: 'Поля поиска без текстовых меток (<label>)',
+        tr: 'Etiketsiz (<label> olmadan) Arama Alanları'
       },
-      desc: {
-        en: 'Creative academic environment for graphic, interior, and industrial design.',
-        az: 'Qrafik dizayn, interyer dizaynı və sənaye dizaynı üzrə yaradıcı tədris mühiti.',
-        ru: 'Творческая среда обучения графическому, интерьерному и промышленному дизайну.',
-        tr: 'Grafik, iç mekan ve endüstriyel tasarım için yaratıcı akademik ortam.'
+      before: {
+        en: 'Search fields relied solely on placeholder="axtar" without <label> or aria-label, so assistive tools could not identify the input.',
+        az: 'Axtarış sahələrində yalnız placeholder="axtar" istifadə olunurdu, <label> və ya aria-label yox idi.',
+        ru: 'Поля поиска использовали только placeholder="axtar" без <label> или aria-label.',
+        tr: 'Arama alanları yalnızca placeholder="axtar" kullanıyordu; <label> veya aria-label yoktu.'
       },
-      cta: {
-        en: 'Explore UNEC School of Design',
-        az: 'UNEC Dizayn Məktəbi haqqında ətraflı',
-        ru: 'Подробнее о школе дизайна UNEC',
-        tr: 'UNEC Tasarım Okulunu İncele'
+      after: {
+        en: 'Properly associated <label for="site-search-input"> plus live aria-live="polite" search result announcements.',
+        az: 'Düzgün bağlanmış <label> etiketi və nəticələri səsləndirən aria-live="polite" elan mexanizmi əlavə edilib.',
+        ru: 'Добавлен связанный <label> и динамическое объявление результатов через aria-live="polite".',
+        tr: 'Doğru ilişkilendirilmiş <label> ve canlı aria-live="polite" sonuç duyurusu eklendi.'
       }
     },
     {
-      id: 'business',
-      category: 'economics',
-      badgeKey: 'badge_biz',
-      url: 'https://unec.edu.az/fakulteler',
+      id: 'p7',
+      wcag: 'WCAG 1.4.3 Contrast Minimum (Level AA)',
       title: {
-        en: 'Faculty of Business and Management',
-        az: 'Biznes və Menecment Fakültəsi',
-        ru: 'Факультет бизнеса и менеджмента',
-        tr: 'İşletme ve Yönetim Fakültesi'
+        en: 'Low-Contrast Footer & No Personalization Tools',
+        az: 'Aşağı Kontrastlı Footer və Fərdiləşdirmə Alətinin Olmaması',
+        ru: 'Низкий контраст в футере и отсутствие настроек',
+        tr: 'Düşük Kontrastlı Footer ve Kişiselleştirme Eksikliği'
       },
-      desc: {
-        en: 'Marketing, management, business administration, and entrepreneurship.',
-        az: 'Marketinq, menecment, biznesin idarə edilməsi və sahibkarlıq ixtisasları.',
-        ru: 'Маркетинг, менеджмент, бизнес-администрирование и предпринимательство.',
-        tr: 'Pazarlama, yönetim, işletme ve girişimcilik programları.'
+      before: {
+        en: 'Footer text used translucent rgba(208, 208, 200, 0.62), falling below the 4.5:1 contrast ratio, with no font-size or contrast controls.',
+        az: 'Footer-də 0.62 şəffaflıqlı solğun rənglər 4.5:1 kontrast həddindən aşağı düşürdü, mətn böyütmə aləti yox idi.',
+        ru: 'Полупрозрачный текст футера не дотягивал до нормы 4.5:1, а инструменты настройки отсутствовали.',
+        tr: 'Footer metinleri 4.5:1 kontrast oranının altında kalıyordu ve metin/kontrast ayarları yoktu.'
       },
-      cta: {
-        en: 'Explore Faculty of Business and Management',
-        az: 'Biznes və Menecment Fakültəsi haqqında ətraflı',
-        ru: 'Подробнее о факультете бизнеса',
-        tr: 'İşletme ve Yönetim Fakültesini İncele'
+      after: {
+        en: '7.5:1–17.7:1 contrast across the whole site, plus an interactive Accessibility Toolbar (100–130% text, High Contrast, Wide Spacing, Reduce Motion).',
+        az: 'Bütün saytda 7.5:1–17.7:1 kontrast nisbəti və canlı Əlçatanlıq Paneli (100–130% mətn, Yüksək Kontrast, Geniş Aralıq, Hərəkət Azaltma).',
+        ru: 'Контраст 7.5:1–17.7:1 и встроенная панель доступности (масштаб текста, высокий контраст, интервалы).',
+        tr: 'Tüm sitede 7.5:1–17.7:1 kontrast ve dahili Erişilebilirlik Araç Çubuğu eklendi.'
       }
     },
     {
-      id: 'tudifak',
-      category: 'international',
-      badgeKey: 'badge_intl',
-      url: 'https://unec.edu.az/fakulteler',
+      id: 'p8',
+      wcag: 'WCAG 1.2.2 Captions & 4.1.2 Name/Role',
       title: {
-        en: 'Turkish World Faculty of Economics (TUDİFAK)',
-        az: 'Türk Dünyası İqtisad Fakültəsi (TUDİFAK)',
-        ru: 'Факультет экономики тюркского мира (TUDİFAK)',
-        tr: 'Türk Dünyası İktisat Fakültesi (TUDİFAK)'
+        en: 'Stat Counters Stuck at "0" & Uncaptioned Videos',
+        az: 'DOM-da "0" Göstərən Sayğaclar və Transkriptsiz Videolar',
+        ru: 'Счётчики «0» в DOM и видео без транскриптов',
+        tr: 'DOM’da "0" Gösteren Sayaçlar ve Dökümsüz Videolar'
       },
-      desc: {
-        en: 'Turkish-taught programs in economics, finance, and international trade.',
-        az: 'Türk dili əsaslı iqtisadiyyat, maliyyə və beynəlxalq ticarət proqramları.',
-        ru: 'Программы на турецком языке по экономике, финансам и международной торговле.',
-        tr: 'Türkçe eğitim veren ekonomi, finans ve uluslararası ticaret programları.'
+      before: {
+        en: 'Key statistics rendered as <h2>0</h2> in HTML before JS ran, and student opinion videos had raw .mp4 links with no captions or transcripts.',
+        az: 'Fakültə və tələbə sayı HTML-də <h2>0</h2> kimi yazılırdı, tələbə videolarında isə heç bir transkript yox idi.',
+        ru: 'Статистика в HTML начиналась с <h2>0</h2>, а у видео студентов отсутствовали текстовые расшифровки.',
+        tr: 'İstatistikler HTML’de <h2>0</h2> olarak başlıyordu ve öğrenci videolarında metin dökümü yoktu.'
       },
-      cta: {
-        en: 'Explore TUDİFAK',
-        az: 'TUDİFAK haqqında ətraflı',
-        ru: 'Подробнее о TUDİFAK',
-        tr: 'TUDİFAK’ı İncele'
-      }
-    },
-    {
-      id: 'russian',
-      category: 'international',
-      badgeKey: 'badge_intl',
-      url: 'https://unec.edu.az/fakulteler',
-      title: {
-        en: 'Russian School of Economics',
-        az: 'Rus İqtisad Məktəbi',
-        ru: 'Русская экономическая школа',
-        tr: 'Rus Ekonomi Okulu'
-      },
-      desc: {
-        en: 'Economics and business programs delivered in Russian.',
-        az: 'Rus dilində tədris olunan iqtisadiyyat və biznes proqramları.',
-        ru: 'Программы по экономике и бизнесу на русском языке.',
-        tr: 'Rusça eğitim verilen ekonomi ve işletme programları.'
-      },
-      cta: {
-        en: 'Explore Russian School of Economics',
-        az: 'Rus İqtisad Məktəbi haqqında ətraflı',
-        ru: 'Подробнее о Русской экономической школе',
-        tr: 'Rus Ekonomi Okulunu İncele'
-      }
-    },
-    {
-      id: 'sabah',
-      category: 'international',
-      badgeKey: 'badge_special',
-      url: 'https://unec.edu.az/fakulteler',
-      title: {
-        en: 'SABAH Center',
-        az: 'SABAH Mərkəzi',
-        ru: 'Центр SABAH',
-        tr: 'SABAH Merkezi'
-      },
-      desc: {
-        en: 'Intensive and innovative academic groups for high-achieving students.',
-        az: 'Yüksək akademik göstəricili tələbələr üçün intensiv və innovativ tədris qrupları.',
-        ru: 'Интенсивные и инновационные группы для студентов с высокими показателями.',
-        tr: 'Yüksek akademik başarıya sahip öğrenciler için yoğun ve yenilikçi gruplar.'
-      },
-      cta: {
-        en: 'Explore SABAH Center',
-        az: 'SABAH Mərkəzi haqqında ətraflı',
-        ru: 'Подробнее о центре SABAH',
-        tr: 'SABAH Merkezini İncele'
-      }
-    },
-    {
-      id: 'grad',
-      category: 'grad',
-      badgeKey: 'badge_grad',
-      url: 'https://unec.edu.az/fakulteler',
-      title: {
-        en: 'UNEC Graduate School',
-        az: 'UNEC Magistratura Məktəbi',
-        ru: 'Магистратура UNEC',
-        tr: 'UNEC Lisansüstü Okulu'
-      },
-      desc: {
-        en: 'Research-oriented master programs and academic career development.',
-        az: 'Elmi-tədqiqat yönümlü magistratura proqramları və akademik karyera dəstəyi.',
-        ru: 'Научно-ориентированные магистерские программы и академическая карьера.',
-        tr: 'Araştırma odaklı yüksek lisans programları ve akademik kariyer desteği.'
-      },
-      cta: {
-        en: 'Explore UNEC Graduate School',
-        az: 'UNEC Magistratura Məktəbi haqqında ətraflı',
-        ru: 'Подробнее о магистратуре UNEC',
-        tr: 'UNEC Lisansüstü Okulunu İncele'
-      }
-    },
-    {
-      id: 'mba',
-      category: 'grad',
-      badgeKey: 'badge_mba',
-      url: 'https://unec.edu.az/fakulteler',
-      title: {
-        en: 'UNEC Business School (MBA)',
-        az: 'UNEC Biznes Məktəbi (MBA)',
-        ru: 'Бизнес-школа UNEC (MBA)',
-        tr: 'UNEC İşletme Okulu (MBA)'
-      },
-      desc: {
-        en: 'International-standard MBA programs for professionals and executives.',
-        az: 'Peşəkarlar və rəhbər kadrlar üçün beynəlxalq standartlı MBA proqramları.',
-        ru: 'Программы MBA международного стандарта для специалистов и руководителей.',
-        tr: 'Profesyoneller ve yöneticiler için uluslararası standartlarda MBA programları.'
-      },
-      cta: {
-        en: 'Explore UNEC Business School',
-        az: 'UNEC Biznes Məktəbi haqqında ətraflı',
-        ru: 'Подробнее о Бизнес-школе UNEC',
-        tr: 'UNEC İşletme Okulunu İncele'
-      }
-    },
-    {
-      id: 'parttime',
-      category: 'grad',
-      badgeKey: 'badge_ext',
-      url: 'https://unec.edu.az/fakulteler',
-      title: {
-        en: 'Center for Part-Time and Continuing Education',
-        az: 'Qiyabi və Əlavə Təhsil Mərkəzi',
-        ru: 'Центр заочного и дополнительного образования',
-        tr: 'Açıköğretim ve Sürekli Eğitim Merkezi'
-      },
-      desc: {
-        en: 'Flexible part-time undergraduate and second higher education pathways.',
-        az: 'Çevik qrafiklə qiyabi bakalavr və təkrar ali təhsil imkanları.',
-        ru: 'Гибкое заочное обучение и программы второго высшего образования.',
-        tr: 'Esnek programlı açıköğretim lisans ve ikinci üniversite imkanları.'
-      },
-      cta: {
-        en: 'Explore Continuing Education Center',
-        az: 'Qiyabi və Əlavə Təhsil Mərkəzi haqqında ətraflı',
-        ru: 'Подробнее о центре заочного образования',
-        tr: 'Sürekli Eğitim Merkezini İncele'
+      after: {
+        en: 'Accessible aria-label values on animated counters and full Video Transcripts in a keyboard-trapped modal for all 4 UNEC student videos.',
+        az: 'Animasiyalı sayğaclarda tam aria-label dəyərləri və bütün 4 UNEC tələbə videosu üçün klaviatura-dostu transkript modalı yaradılıb.',
+        ru: 'Анимированные счётчики имеют точный aria-label, а к каждому видео UNEC добавлен текстовый транскрипт.',
+        tr: 'Animasyonlu sayaçlara tam aria-label ve tüm 4 UNEC öğrenci videosu için döküm penceresi eklendi.'
       }
     }
   ];
 
-  const NEWS_DATA = [
+  const VIDEO_SLIDES_DATA = [
     {
-      id: 'n1',
-      url: 'https://unec.edu.az/az/news/rektor-unec-in-iddiasi-tehsilde-suni-intellekt-uzre-regional-huba-cevrilmekdir',
-      meta: { en: 'News • AI & Education', az: 'Xəbər • Süni İntellekt və Təhsil', ru: 'Новости • ИИ и образование', tr: 'Haber • Yapay Zeka ve Eğitim' },
-      title: {
-        en: 'Rector: UNEC aims to become a regional hub for artificial intelligence in education',
-        az: 'Rektor: UNEC-in iddiası təhsildə süni intellekt üzrə regional huba çevrilməkdir',
-        ru: 'Ректор: UNEC стремится стать региональным хабом по ИИ в образовании',
-        tr: 'Rektör: UNEC eğitimde yapay zeka alanında bölgesel merkez olmayı hedefliyor'
-      },
-      desc: {
-        en: 'At the international conference hosted by UNEC, experts discussed new opportunities and challenges of AI in higher education.',
-        az: 'UNEC-in təşkil etdiyi beynəlxalq konfransda süni intellektin ali təhsildə yaratdığı yeni imkanlar və çağırışlar müzakirə olunub.',
-        ru: 'На международной конференции в UNEC эксперты обсудили новые возможности и вызовы ИИ в высшем образовании.',
-        tr: 'UNEC ev sahipliğindeki uluslararası konferansta yapay zekanın yükseköğretimdeki fırsatları ele alındı.'
-      },
-      cta: { en: 'Read full article on Rector keynote', az: 'Rektorun çıxışı ilə bağlı xəbəri tam oxu', ru: 'Читать статью о выступлении ректора', tr: 'Rektörün konuşmasıyla ilgili haberi oku' }
-    },
-    {
-      id: 'n2',
-      url: 'https://unec.edu.az/az/news/suni-intellekt-ve-tehsilin-geleceyi-unec-in-beynelxalq-konfransinda-4-vorksop',
-      meta: { en: 'News • International Conference', az: 'Xəbər • Beynəlxalq Konfrans', ru: 'Новости • Международная конференция', tr: 'Haber • Uluslararası Konferans' },
-      title: {
-        en: 'AI and the future of education: 4 workshops held at UNEC conference',
-        az: 'Süni intellekt və təhsilin gələcəyi: UNEC-in beynəlxalq konfransında 4 vorkşop',
-        ru: 'ИИ и будущее образования: 4 воркшопа на конференции UNEC',
-        tr: 'Yapay zeka ve eğitimin geleceği: UNEC konferansında 4 çalıştay'
-      },
-      desc: {
-        en: 'Local and international specialists led practical sessions on teaching transformation and fair assessment.',
-        az: 'Yerli və xarici ekspertlərin iştirakı ilə tədrisin transformasiyası və ədalətli qiymətləndirmə mövzularında praktiki sessiyalar keçirilib.',
-        ru: 'Местные и зарубежные специалисты провели практические сессии по трансформации обучения и оценке знаний.',
-        tr: 'Yerli ve yabancı uzmanlar öğretim dönüşümü ve adil değerlendirme üzerine pratik oturumlar düzenledi.'
-      },
-      cta: { en: 'Read full article on conference workshops', az: 'Konfrans vorkşopları haqqında xəbəri oxu', ru: 'Читать о воркшопах конференции', tr: 'Konferans çalıştayları haberini oku' }
-    },
-    {
-      id: 'n3',
-      url: 'https://unec.edu.az/az/news/unec-de-azerbaycanin-iqtisadiyyatinda-sahelerarasi-elaqelere-dair-elmi-seminar-kecirilib',
-      meta: { en: 'News • Research Seminar', az: 'Xəbər • Elmi Seminar', ru: 'Новости • Научный семинар', tr: 'Haber • Bilimsel Seminer' },
-      title: {
-        en: 'Scientific seminar on intersectoral relations in Azerbaijan’s economy held at UNEC',
-        az: 'UNEC-də Azərbaycanın iqtisadiyyatında sahələrarası əlaqələrə dair elmi seminar keçirilib',
-        ru: 'В UNEC прошёл научный семинар по межотраслевым связям в экономике Азербайджана',
-        tr: 'UNEC’te Azerbaycan ekonomisinde sektörler arası ilişkiler konulu seminer düzenlendi'
-      },
-      desc: {
-        en: 'Researchers and doctoral candidates presented new models for economic diversification.',
-        az: 'Tədqiqatçılar və doktorantlar iqtisadiyyatın şaxələndirilməsi üzrə yeni modelləri təqdim ediblər.',
-        ru: 'Исследователи и докторанты представили новые модели диверсификации экономики.',
-        tr: 'Araştırmacılar ve doktora öğrencileri ekonomik çeşitlendirme modellerini sundu.'
-      },
-      cta: { en: 'Read full article on research seminar', az: 'Elmi seminar xəbərini tam oxu', ru: 'Читать статью о научном семинаре', tr: 'Bilimsel seminer haberini oku' }
-    }
-  ];
-
-  const EVENTS_DATA = [
-    {
-      id: 'e1',
-      day: '02',
-      month: { en: 'Nov 2026', az: 'Noy 2026', ru: 'Ноя 2026', tr: 'Kas 2026' },
-      ariaDate: '2 November 2026',
-      title: {
-        en: 'Conference on Sustainable Economic Development',
-        az: 'Davamlı iqtisadi inkişafa həsr olunan konfrans',
-        ru: 'Конференция по устойчивому экономическому развитию',
-        tr: 'Sürdürülebilir Ekonomik Kalkınma Konferansı'
-      },
-      meta: {
-        en: 'Turkmen State Institute of Economics and Management',
-        az: 'Türkmən Dövlət İqtisadiyyat və Menecment İnstitutu',
-        ru: 'Туркменский государственный институт экономики и управления',
-        tr: 'Türkmen Devlet Ekonomi ve Yönetim Enstitüsü'
-      }
-    },
-    {
-      id: 'e2',
-      day: '07',
-      month: { en: 'Sep 2026', az: 'Sen 2026', ru: 'Сен 2026', tr: 'Eyl 2026' },
-      ariaDate: '7 September 2026',
-      title: {
-        en: 'International Conference on Sustainable Development Goals',
-        az: 'Dayanıqlı İnkişaf Məqsədlərinə həsr olunan beynəlxalq konfrans',
-        ru: 'Международная конференция по Целям устойчивого развития',
-        tr: 'Sürdürülebilir Kalkınma Hedefleri Uluslararası Konferansı'
-      },
-      meta: {
-        en: 'Almaty • International Academic Platform',
-        az: 'Almatı • Beynəlxalq akademik platforma',
-        ru: 'Алматы • Международная академическая платформа',
-        tr: 'Almatı • Uluslararası Akademik Platform'
-      }
-    }
-  ];
-
-  const ANNOUNCEMENTS_DATA = [
-    {
-      id: 'a1',
-      url: 'https://unec.edu.az/az/elan/alim-ve-tedqiqatcilar-ucun-venture-scientist-proqrami',
-      title: {
-        en: '"Venture Scientist" program for researchers and scholars',
-        az: 'Alim və tədqiqatçılar üçün "Venture Scientist" proqramı',
-        ru: 'Программа «Venture Scientist» для учёных и исследователей',
-        tr: 'Araştırmacılar için "Venture Scientist" programı'
-      },
-      desc: {
-        en: 'Registration is open for commercializing scientific ideas and startup initiatives.',
-        az: 'Elmi ideyaların kommersiyalaşdırılması və startap təşəbbüsləri üçün qeydiyyat açıqdır.',
-        ru: 'Открыта регистрация для коммерциализации научных идей и стартап-инициатив.',
-        tr: 'Bilimsel fikirlerin ticarileştirilmesi ve girişim inisiyatifleri için kayıtlar açık.'
-      },
-      cta: { en: 'View Venture Scientist announcement', az: 'Venture Scientist elanına keçid', ru: 'Перейти к объявлению Venture Scientist', tr: 'Venture Scientist duyurusunu görüntüle' }
-    },
-    {
-      id: 'a2',
-      url: 'https://unec.edu.az/az/elan/unec-de-turcademy-akademik-elektron-kitab-platformasina-giris-imkani-yaradilib',
-      title: {
-        en: 'Access to "Turcademy" academic e-book platform at UNEC',
-        az: 'UNEC-də "Turcademy" elektron kitab platformasına giriş',
-        ru: 'Доступ к платформе электронных книг «Turcademy» в UNEC',
-        tr: 'UNEC’te "Turcademy" akademik e-kitap platformuna erişim'
-      },
-      desc: {
-        en: 'Thousands of academic e-books are now accessible for students and faculty.',
-        az: 'Tələbə və müəllimlər üçün minlərlə akademik elektron kitab əlçatan edilib.',
-        ru: 'Тысячи академических электронных книг теперь доступны студентам и преподавателям.',
-        tr: 'Binlerce akademik e-kitap artık öğrenci ve akademisyenlerin erişimine açık.'
-      },
-      cta: { en: 'Read Turcademy access guide', az: 'Turcademy giriş təlimatını oxu', ru: 'Читать инструкцию Turcademy', tr: 'Turcademy erişim rehberini oku' }
-    }
-  ];
-
-  const TESTIMONIALS_DATA = [
-    {
-      id: 't1',
-      meta: { en: 'Fatimə Əsgərova • Azerbaijan', az: 'Fatimə Əsgərova • Azərbaycan', ru: 'Фатима Аскерова • Азербайджан', tr: 'Fatimə Əsgərova • Azerbaycan' },
+      id: 'v1',
+      name: 'Fatimə Əsgərova',
+      country: { en: 'Azerbaijan', az: 'Azərbaycan', ru: 'Азербайджан', tr: 'Azerbaycan' },
+      cover: 'assets/videos/fatima.webp',
+      videoUrl: 'https://unec.edu.az/storage/OpinionVideo/01K4A9B1V4722AR945H9WJ3A4H.mp4',
       quote: {
         en: '"The theoretical and practical knowledge I gained at UNEC empowered me to participate confidently in international projects."',
         az: '"UNEC-də qazandığım nəzəri və praktiki biliklər beynəlxalq layihələrdə sərbəst iştirak etməyimə imkan yaratdı."',
@@ -921,8 +723,31 @@
       }
     },
     {
-      id: 't2',
-      meta: { en: 'Ting Li • China (International Student)', az: 'Ting Li • Çin (Beynəlxalq tələbə)', ru: 'Тин Ли • Китай (Иностранный студент)', tr: 'Ting Li • Çin (Uluslararası Öğrenci)' },
+      id: 'v2',
+      name: 'Səkinə Mahmudova',
+      country: { en: 'Azerbaijan', az: 'Azərbaycan', ru: 'Азербайджан', tr: 'Azerbaycan' },
+      cover: 'assets/videos/sakina.png',
+      videoUrl: 'https://unec.edu.az/storage/OpinionVideo/01KFJ4CMFZ33325YBXZEZ7REZT.mp4',
+      quote: {
+        en: '"UNEC combines strong academic mentorship with real-world economic research and student leadership."',
+        az: '"UNEC güclü akademik mentorluğu real iqtisadi tədqiqatlar və tələbə liderliyi ilə birləşdirir."',
+        ru: '«UNEC объединяет сильное академическое наставничество с реальными экономическими исследованиями.»',
+        tr: '"UNEC güçlü akademik mentorluğu gerçek ekonomi araştırmaları ve öğrenci liderliği ile birleştiriyor."'
+      },
+      modalTitle: { en: 'Səkinə Mahmudova — Video Transcript', az: 'Səkinə Mahmudova — Video Transkripti', ru: 'Сакина Махмудова — Транскрипт видео', tr: 'Səkinə Mahmudova — Video Dökümü' },
+      modalBody: {
+        en: 'I am Səkinə Mahmudova. Studying at UNEC gave me direct access to research seminars, international conferences, and an active student community.',
+        az: 'Mən Səkinə Mahmudova. UNEC-də təhsil mənə elmi seminarlar, beynəlxalq konfranslar və fəal tələbə icmasında iştirak imkanı yaratdı.',
+        ru: 'Я Сакина Махмудова. Обучение в UNEC открыло мне доступ к научным семинарам и международным конференциям.',
+        tr: 'Ben Səkinə Mahmudova. UNEC’te eğitimim bana araştırma seminerleri ve uluslararası konferanslara katılım fırsatı sundu.'
+      }
+    },
+    {
+      id: 'v3',
+      name: 'Ting Li',
+      country: { en: 'China (International Student)', az: 'Çin (Beynəlxalq tələbə)', ru: 'Китай (Иностранный студент)', tr: 'Çin (Uluslararası Öğrenci)' },
+      cover: 'assets/videos/tingli.webp',
+      videoUrl: 'https://unec.edu.az/storage/OpinionVideo/01KA831X68B8M81S9J507JX8WM.mp4',
       quote: {
         en: '"The international environment and supportive faculty made studying in Baku comfortable and rewarding."',
         az: '"Beynəlxalq mühit və müəllimlərin dəstəyi Bakıda təhsil almaq təcrübəmi çox rahat və səmərəli etdi."',
@@ -936,6 +761,209 @@
         ru: 'Я приехал из Китая учиться в UNEC. Инклюзивная среда для иностранных студентов и программы двойного диплома помогли моему академическому росту.',
         tr: 'Çin’den UNEC’te okumak için geldim. Uluslararası öğrenciler için sunulan kapsayıcı ortam ve çift diploma imkanları gelişimime büyük katkı sağladı.'
       }
+    },
+    {
+      id: 'v4',
+      name: 'Lia Simanjuntak',
+      country: { en: 'Italy / International Exchange', az: 'İtaliya / Beynəlxalq mübadilə', ru: 'Италия / Международный обмен', tr: 'İtalya / Uluslararası Değişim' },
+      cover: 'assets/videos/lia.webp',
+      videoUrl: 'https://unec.edu.az/storage/OpinionVideo/01K6293FJ7D0G7JY35FMBF2D66.mp4',
+      quote: {
+        en: '"UNEC’s global partnerships and English-taught courses created an unforgettable academic exchange experience."',
+        az: '"UNEC-in qlobal tərəfdaşlıqları və ingilisdilli dərsləri unudulmaz akademik mübadilə təcrübəsi yaratdı."',
+        ru: '«Глобальные партнёрства UNEC и курсы на английском языке подарили незабываемый опыт академического обмена.»',
+        tr: '"UNEC’in küresel ortaklıkları ve İngilizce dersleri unutulmaz bir akademik değişim deneyimi sundu."'
+      },
+      modalTitle: { en: 'Lia Simanjuntak — Video Transcript', az: 'Lia Simanjuntak — Video Transkripti', ru: 'Лиа Симанджунтак — Транскрипт видео', tr: 'Lia Simanjuntak — Video Dökümü' },
+      modalBody: {
+        en: 'Hello, I am Lia Simanjuntak. Participating in international programs at UNEC allowed me to collaborate with peers from diverse backgrounds and explore Baku.',
+        az: 'Salam, mən Lia Simanjuntak. UNEC-in beynəlxalq proqramlarında iştirak mənə müxtəlif ölkələrdən olan tələbələrlə əməkdaşlıq etmək imkanı verdi.',
+        ru: 'Здравствуйте, я Лиа Симанджунтак. Участие в международных программах UNEC позволило мне сотрудничать со студентами из разных стран.',
+        tr: 'Merhaba, ben Lia Simanjuntak. UNEC uluslararası programlarına katılmak farklı kültürlerden öğrencilerle iş birliği yapmamı sağladı.'
+      }
+    }
+  ];
+
+  const FACULTIES_DATA = [
+    {
+      id: 'ise',
+      category: 'international',
+      badgeKey: 'badge_intl',
+      url: 'https://ise.unec.edu.az/',
+      title: { en: 'International School of Economics (ISE)', az: 'Beynəlxalq İqtisadiyyat Məktəbi (ISE)', ru: 'Международная школа экономики (ISE)', tr: 'Uluslararası Ekonomi Okulu (ISE)' },
+      desc: { en: 'English-taught undergraduate programs offering dual degrees and international exchange.', az: 'Tədrisi tam ingilis dilində aparılan, ikili diplom və mübadilə imkanları təqdim edən fakültə.', ru: 'Программы бакалавриата на английском языке с возможностью двойного диплома и обмена.', tr: 'İngilizce eğitim veren, çift diploma ve uluslararası değişim sunan fakülte.' },
+      cta: { en: 'Explore International School of Economics', az: 'Beynəlxalq İqtisadiyyat Məktəbi haqqında ətraflı', ru: 'Подробнее о Международной школе экономики', tr: 'Uluslararası Ekonomi Okulunu İncele' }
+    },
+    {
+      id: 'digital',
+      category: 'tech',
+      badgeKey: 'badge_tech',
+      url: 'https://regemsal.unec.edu.az/',
+      title: { en: 'Faculty of Digital Economy', az: 'Rəqəmsal İqtisadiyyat Fakültəsi', ru: 'Факультет цифровой экономики', tr: 'Dijital Ekonomi Fakültesi' },
+      desc: { en: 'Information technology, data analytics, cybersecurity, and digital management programs.', az: 'İnformasiya texnologiyaları, data analitikası, kibertəhlükəsizlik və rəqəmsal idarəetmə ixtisasları.', ru: 'Информационные технологии, аналитика данных, кибербезопасность и цифровое управление.', tr: 'Bilgi teknolojileri, veri analitiği, siber güvenlik ve dijital yönetim programları.' },
+      cta: { en: 'Explore Faculty of Digital Economy', az: 'Rəqəmsal İqtisadiyyat Fakültəsi haqqında ətraflı', ru: 'Подробнее о факультете цифровой экономики', tr: 'Dijital Ekonomi Fakültesini İncele' }
+    },
+    {
+      id: 'finance',
+      category: 'economics',
+      badgeKey: 'badge_econ',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'Faculty of Finance and Accounting', az: 'Maliyyə və Mühasibat Fakültəsi', ru: 'Факультет финансов и бухгалтерского учёта', tr: 'Finans ve Muhasebe Fakültesi' },
+      desc: { en: 'Modern undergraduate training in finance, accounting, auditing, and banking.', az: 'Maliyyə, mühasibat uçotu, audit və bank işi üzrə müasir bakalavr hazırlığı.', ru: 'Современная подготовка в области финансов, учёта, аудита и банковского дела.', tr: 'Finans, muhasebe, denetim ve bankacılık alanlarında modern lisans eğitimi.' },
+      cta: { en: 'Explore Faculty of Finance and Accounting', az: 'Maliyyə və Mühasibat Fakültəsi haqqında ətraflı', ru: 'Подробнее о факультете финансов', tr: 'Finans ve Muhasebe Fakültesini İncele' }
+    },
+    {
+      id: 'econ',
+      category: 'economics',
+      badgeKey: 'badge_econ',
+      url: 'https://ecom.unec.edu.az/',
+      title: { en: 'Faculty of Economics and Management', az: 'İqtisadiyyat və İdarəetmə Fakültəsi', ru: 'Факультет экономики и управления', tr: 'Ekonomi ve Yönetim Fakültesi' },
+      desc: { en: 'Macroeconomics, public administration, and sustainable economic development.', az: 'Makroiqtisadiyyat, dövlət və bələdiyyə idarəetməsi və davamlı inkişaf proqramları.', ru: 'Макроэкономика, государственное управление и устойчивое экономическое развитие.', tr: 'Makroekonomi, kamu yönetimi ve sürdürülebilir ekonomik kalkınma programları.' },
+      cta: { en: 'Explore Faculty of Economics and Management', az: 'İqtisadiyyat və İdarəetmə Fakültəsi haqqında ətraflı', ru: 'Подробнее о факультете экономики и управления', tr: 'Ekonomi ve Yönetim Fakültesini İncele' }
+    },
+    {
+      id: 'eng',
+      category: 'tech',
+      badgeKey: 'badge_eng',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'Faculty of Engineering', az: 'Mühəndislik Fakültəsi', ru: 'Инженерный факультет', tr: 'Mühendislik Fakültesi' },
+      desc: { en: 'Food engineering, industrial engineering, materials science, and environmental engineering.', az: 'Qida mühəndisliyi, sənaye mühəndisliyi, materialşünaslıq və ekologiya mühəndisliyi.', ru: 'Пищевая инженерия, промышленная инженерия, материаловедение и экологическая инженерия.', tr: 'Gıda mühendisliği, endüstri mühendisliği, malzeme bilimi ve çevre mühendisliği.' },
+      cta: { en: 'Explore Faculty of Engineering', az: 'Mühəndislik Fakültəsi haqqında ətraflı', ru: 'Подробнее об инженерном факультете', tr: 'Mühendislik Fakültesini İncele' }
+    },
+    {
+      id: 'design',
+      category: 'tech',
+      badgeKey: 'badge_design',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'UNEC School of Design', az: 'UNEC Dizayn Məktəbi', ru: 'Школа дизайна UNEC', tr: 'UNEC Tasarım Okulu' },
+      desc: { en: 'Creative academic environment for graphic, interior, and industrial design.', az: 'Qrafik dizayn, interyer dizaynı və sənaye dizaynı üzrə yaradıcı tədris mühiti.', ru: 'Творческая среда обучения графическому, интерьерному и промышленному дизайну.', tr: 'Grafik, iç mekan ve endüstriyel tasarım için yaratıcı akademik ortam.' },
+      cta: { en: 'Explore UNEC School of Design', az: 'UNEC Dizayn Məktəbi haqqında ətraflı', ru: 'Подробнее о школе дизайна UNEC', tr: 'UNEC Tasarım Okulunu İncele' }
+    },
+    {
+      id: 'business',
+      category: 'economics',
+      badgeKey: 'badge_biz',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'Faculty of Business and Management', az: 'Biznes və Menecment Fakültəsi', ru: 'Факультет бизнеса и менеджмента', tr: 'İşletme ve Yönetim Fakültesi' },
+      desc: { en: 'Marketing, management, business administration, and entrepreneurship.', az: 'Marketinq, menecment, biznesin idarə edilməsi və sahibkarlıq ixtisasları.', ru: 'Маркетинг, менеджмент, бизнес-администрирование и предпринимательство.', tr: 'Pazarlama, yönetim, işletme ve girişimcilik programları.' },
+      cta: { en: 'Explore Faculty of Business and Management', az: 'Biznes və Menecment Fakültəsi haqqında ətraflı', ru: 'Подробнее о факультете бизнеса', tr: 'İşletme ve Yönetim Fakültesini İncele' }
+    },
+    {
+      id: 'tudifak',
+      category: 'international',
+      badgeKey: 'badge_intl',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'Turkish World Faculty of Economics (TUDİFAK)', az: 'Türk Dünyası İqtisad Fakültəsi (TUDİFAK)', ru: 'Факультет экономики тюркского мира (TUDİFAK)', tr: 'Türk Dünyası İktisat Fakültesi (TUDİFAK)' },
+      desc: { en: 'Turkish-taught programs in economics, finance, and international trade.', az: 'Türk dili əsaslı iqtisadiyyat, maliyyə və beynəlxalq ticarət proqramları.', ru: 'Программы на турецком языке по экономике, финансам и международной торговле.', tr: 'Türkçe eğitim veren ekonomi, finans ve uluslararası ticaret programları.' },
+      cta: { en: 'Explore TUDİFAK', az: 'TUDİFAK haqqında ətraflı', ru: 'Подробнее о TUDİFAK', tr: 'TUDİFAK’ı İncele' }
+    },
+    {
+      id: 'russian',
+      category: 'international',
+      badgeKey: 'badge_intl',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'Russian School of Economics', az: 'Rus İqtisad Məktəbi', ru: 'Русская экономическая школа', tr: 'Rus Ekonomi Okulu' },
+      desc: { en: 'Economics and business programs delivered in Russian.', az: 'Rus dilində tədris olunan iqtisadiyyat və biznes proqramları.', ru: 'Программы по экономике и бизнесу на русском языке.', tr: 'Rusça eğitim verilen ekonomi ve işletme programları.' },
+      cta: { en: 'Explore Russian School of Economics', az: 'Rus İqtisad Məktəbi haqqında ətraflı', ru: 'Подробнее о Русской экономической школе', tr: 'Rus Ekonomi Okulunu İncele' }
+    },
+    {
+      id: 'sabah',
+      category: 'international',
+      badgeKey: 'badge_special',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'SABAH Center', az: 'SABAH Mərkəzi', ru: 'Центр SABAH', tr: 'SABAH Merkezi' },
+      desc: { en: 'Intensive and innovative academic groups for high-achieving students.', az: 'Yüksək akademik göstəricili tələbələr üçün intensiv və innovativ tədris qrupları.', ru: 'Интенсивные и инновационные группы для студентов с высокими показателями.', tr: 'Yüksek akademik başarıya sahip öğrenciler için yoğun ve yenilikçi gruplar.' },
+      cta: { en: 'Explore SABAH Center', az: 'SABAH Mərkəzi haqqında ətraflı', ru: 'Подробнее о центре SABAH', tr: 'SABAH Merkezini İncele' }
+    },
+    {
+      id: 'grad',
+      category: 'grad',
+      badgeKey: 'badge_grad',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'UNEC Graduate School', az: 'UNEC Magistratura Məktəbi', ru: 'Магистратура UNEC', tr: 'UNEC Lisansüstü Okulu' },
+      desc: { en: 'Research-oriented master programs and academic career development.', az: 'Elmi-tədqiqat yönümlü magistratura proqramları və akademik karyera dəstəyi.', ru: 'Научно-ориентированные магистерские программы и академическая карьера.', tr: 'Araştırma odaklı yüksek lisans programları ve akademik kariyer desteği.' },
+      cta: { en: 'Explore UNEC Graduate School', az: 'UNEC Magistratura Məktəbi haqqında ətraflı', ru: 'Подробнее о магистратуре UNEC', tr: 'UNEC Lisansüstü Okulunu İncele' }
+    },
+    {
+      id: 'mba',
+      category: 'grad',
+      badgeKey: 'badge_mba',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'UNEC Business School (MBA)', az: 'UNEC Biznes Məktəbi (MBA)', ru: 'Бизнес-школа UNEC (MBA)', tr: 'UNEC İşletme Okulu (MBA)' },
+      desc: { en: 'International-standard MBA programs for professionals and executives.', az: 'Peşəkarlar və rəhbər kadrlar üçün beynəlxalq standartlı MBA proqramları.', ru: 'Программы MBA международного стандарта для специалистов и руководителей.', tr: 'Profesyoneller ve yöneticiler için uluslararası standartlarda MBA programları.' },
+      cta: { en: 'Explore UNEC Business School', az: 'UNEC Biznes Məktəbi haqqında ətraflı', ru: 'Подробнее о Бизнес-школе UNEC', tr: 'UNEC İşletme Okulunu İncele' }
+    },
+    {
+      id: 'parttime',
+      category: 'grad',
+      badgeKey: 'badge_ext',
+      url: 'https://unec.edu.az/fakulteler',
+      title: { en: 'Center for Part-Time and Continuing Education', az: 'Qiyabi və Əlavə Təhsil Mərkəzi', ru: 'Центр заочного и дополнительного образования', tr: 'Açıköğretim ve Sürekli Eğitim Merkezi' },
+      desc: { en: 'Flexible part-time undergraduate and second higher education pathways.', az: 'Çevik qrafiklə qiyabi bakalavr və təkrar ali təhsil imkanları.', ru: 'Гибкое заочное обучение и программы второго высшего образования.', tr: 'Esnek programlı açıköğretim lisans ve ikinci üniversite imkanları.' },
+      cta: { en: 'Explore Continuing Education Center', az: 'Qiyabi və Əlavə Təhsil Mərkəzi haqqında ətraflı', ru: 'Подробнее о центре заочного образования', tr: 'Sürekli Eğitim Merkezini İncele' }
+    }
+  ];
+
+  const NEWS_DATA = [
+    {
+      id: 'n1',
+      url: 'https://unec.edu.az/az/news/rektor-unec-in-iddiasi-tehsilde-suni-intellekt-uzre-regional-huba-cevrilmekdir',
+      meta: { en: 'Featured • AI & Higher Education', az: 'Fokus • Süni İntellekt və Təhsil', ru: 'В фокусе • ИИ и образование', tr: 'Odak • Yapay Zeka ve Eğitim' },
+      title: { en: 'Rector: UNEC aims to become a regional hub for artificial intelligence in education', az: 'Rektor: UNEC-in iddiası təhsildə süni intellekt üzrə regional huba çevrilməkdir', ru: 'Ректор: UNEC стремится стать региональным хабом по ИИ в образовании', tr: 'Rektör: UNEC eğitimde yapay zeka alanında bölgesel merkez olmayı hedefliyor' },
+      desc: { en: 'At the international conference hosted by UNEC, global experts and university leaders examined how artificial intelligence is reshaping university curricula, research integrity, and personalized learning.', az: 'UNEC-in təşkil etdiyi beynəlxalq konfransda yerli və xarici ekspertlər süni intellektin ali təhsildə tədris proqramlarını və tədqiqatları necə dəyişdirdiyini müzakirə ediblər.', ru: 'На международной конференции в UNEC эксперты обсудили новые возможности и вызовы ИИ в высшем образовании.', tr: 'UNEC ev sahipliğindeki uluslararası konferansta yapay zekanın yükseköğretimdeki fırsatları ele alındı.' },
+      cta: { en: 'Read full article on Rector keynote', az: 'Rektorun çıxışı ilə bağlı xəbəri tam oxu', ru: 'Читать статью о выступлении ректора', tr: 'Rektörün konuşmasıyla ilgili haberi oku' }
+    },
+    {
+      id: 'n2',
+      url: 'https://unec.edu.az/az/news/suni-intellekt-ve-tehsilin-geleceyi-unec-in-beynelxalq-konfransinda-4-vorksop',
+      meta: { en: 'News • International Conference', az: 'Xəbər • Beynəlxalq Konfrans', ru: 'Новости • Международная конференция', tr: 'Haber • Uluslararası Konferans' },
+      title: { en: 'AI and the future of education: 4 workshops held at UNEC conference', az: 'Süni intellekt və təhsilin gələcəyi: UNEC-in beynəlxalq konfransında 4 vorkşop', ru: 'ИИ и будущее образования: 4 воркшопа на конференции UNEC', tr: 'Yapay zeka ve eğitimin geleceği: UNEC konferansında 4 çalıştay' },
+      desc: { en: 'Local and international specialists led practical sessions on teaching transformation and fair assessment.', az: 'Yerli və xarici ekspertlərin iştirakı ilə tədrisin transformasiyası və ədalətli qiymətləndirmə mövzularında praktiki sessiyalar keçirilib.', ru: 'Местные и зарубежные специалисты провели практические сессии по трансформации обучения и оценке знаний.', tr: 'Yerli ve yabancı uzmanlar öğretim dönüşümü ve adil değerlendirme üzerine pratik oturumlar düzenledi.' },
+      cta: { en: 'Read full article on conference workshops', az: 'Konfrans vorkşopları haqqında xəbəri oxu', ru: 'Читать о воркшопах конференции', tr: 'Konferans çalıştayları haberini oku' }
+    },
+    {
+      id: 'n3',
+      url: 'https://unec.edu.az/az/news/unec-de-azerbaycanin-iqtisadiyyatinda-sahelerarasi-elaqelere-dair-elmi-seminar-kecirilib',
+      meta: { en: 'News • Research Seminar', az: 'Xəbər • Elmi Seminar', ru: 'Новости • Научный семинар', tr: 'Haber • Bilimsel Seminer' },
+      title: { en: 'Scientific seminar on intersectoral relations in Azerbaijan’s economy held at UNEC', az: 'UNEC-də Azərbaycanın iqtisadiyyatında sahələrarası əlaqələrə dair elmi seminar keçirilib', ru: 'В UNEC прошёл научный семинар по межотраслевым связям в экономике Азербайджана', tr: 'UNEC’te Azerbaycan ekonomisinde sektörler arası ilişkiler konulu seminer düzenlendi' },
+      desc: { en: 'Researchers and doctoral candidates presented new models for economic diversification.', az: 'Tədqiqatçılar və doktorantlar iqtisadiyyatın şaxələndirilməsi üzrə yeni modelləri təqdim ediblər.', ru: 'Исследователи и докторанты представили новые модели диверсификации экономики.', tr: 'Araştırmacılar ve doktora öğrencileri ekonomik çeşitlendirme modellerini sundu.' },
+      cta: { en: 'Read full article on research seminar', az: 'Elmi seminar xəbərini tam oxu', ru: 'Читать статью о научном семинаре', tr: 'Bilimsel seminer haberini oku' }
+    }
+  ];
+
+  const EVENTS_DATA = [
+    {
+      id: 'e1',
+      day: '02',
+      month: { en: 'Nov 2026', az: 'Noy 2026', ru: 'Ноя 2026', tr: 'Kas 2026' },
+      ariaDate: '2 November 2026',
+      title: { en: 'Conference on Sustainable Economic Development', az: 'Davamlı iqtisadi inkişafa həsr olunan konfrans', ru: 'Конференция по устойчивому экономическому развитию', tr: 'Sürdürülebilir Ekonomik Kalkınma Konferansı' },
+      meta: { en: 'Turkmen State Institute of Economics and Management', az: 'Türkmən Dövlət İqtisadiyyat və Menecment İnstitutu', ru: 'Туркменский государственный институт экономики и управления', tr: 'Türkmen Devlet Ekonomi ve Yönetim Enstitüsü' }
+    },
+    {
+      id: 'e2',
+      day: '07',
+      month: { en: 'Sep 2026', az: 'Sen 2026', ru: 'Сен 2026', tr: 'Eyl 2026' },
+      ariaDate: '7 September 2026',
+      title: { en: 'International Conference on Sustainable Development Goals', az: 'Dayanıqlı İnkişaf Məqsədlərinə həsr olunan beynəlxalq konfrans', ru: 'Международная конференция по Целям устойчивого развития', tr: 'Sürdürülebilir Kalkınma Hedefleri Uluslararası Konferansı' },
+      meta: { en: 'Almaty • International Academic Platform', az: 'Almatı • Beynəlxalq akademik platforma', ru: 'Алматы • Международная академическая платформа', tr: 'Almatı • Uluslararası Akademik Platform' }
+    }
+  ];
+
+  const ANNOUNCEMENTS_DATA = [
+    {
+      id: 'a1',
+      url: 'https://unec.edu.az/az/elan/alim-ve-tedqiqatcilar-ucun-venture-scientist-proqrami',
+      title: { en: '"Venture Scientist" program for researchers and scholars', az: 'Alim və tədqiqatçılar üçün "Venture Scientist" proqramı', ru: 'Программа «Venture Scientist» для учёных и исследователей', tr: 'Araştırmacılar için "Venture Scientist" programı' },
+      desc: { en: 'Registration is open for commercializing scientific ideas and startup initiatives.', az: 'Elmi ideyaların kommersiyalaşdırılması və startap təşəbbüsləri üçün qeydiyyat açıqdır.', ru: 'Открыта регистрация для коммерциализации научных идей и стартап-инициатив.', tr: 'Bilimsel fikirlerin ticarileştirilmesi ve girişim inisiyatifleri için kayıtlar açık.' },
+      cta: { en: 'View Venture Scientist announcement', az: 'Venture Scientist elanına keçid', ru: 'Перейти к объявлению Venture Scientist', tr: 'Venture Scientist duyurusunu görüntüle' }
+    },
+    {
+      id: 'a2',
+      url: 'https://unec.edu.az/az/elan/unec-de-turcademy-akademik-elektron-kitab-platformasina-giris-imkani-yaradilib',
+      title: { en: 'Access to "Turcademy" academic e-book platform at UNEC', az: 'UNEC-də "Turcademy" elektron kitab platformasına giriş', ru: 'Доступ к платформе электронных книг «Turcademy» в UNEC', tr: 'UNEC’te "Turcademy" akademik e-kitap platformuna erişim' },
+      desc: { en: 'Thousands of academic e-books are now accessible for students and faculty.', az: 'Tələbə və müəllimlər üçün minlərlə akademik elektron kitab əlçatan edilib.', ru: 'Тысячи академических электронных книг теперь доступны студентам и преподавателям.', tr: 'Binlerce akademik e-kitap artık öğrenci ve akademisyenlerin erişimine açık.' },
+      cta: { en: 'Read Turcademy access guide', az: 'Turcademy giriş təlimatını oxu', ru: 'Читать инструкцию Turcademy', tr: 'Turcademy erişim rehberini oku' }
     }
   ];
 
@@ -1033,6 +1061,7 @@
     })();
 
     const [lang, setLang] = useState(initialLang);
+    const [theme, setTheme] = useState(() => (localStorage.getItem('unec_theme') === 'dark' ? 'dark' : 'light'));
     const [a11yOpen, setA11yOpen] = useState(false);
     const [scale, setScale] = useState(() => localStorage.getItem('unec_scale') || '1');
     const [contrast, setContrast] = useState(() => localStorage.getItem('unec_contrast') === 'true');
@@ -1042,6 +1071,8 @@
     const [mobileNavOpen, setMobileNavOpen] = useState(false);
     const [openDropdown, setOpenDropdown] = useState(null);
     const [facultyFilter, setFacultyFilter] = useState('all');
+    const [auditIndex, setAuditIndex] = useState(0);
+    const [videoIndex, setVideoIndex] = useState(0);
     const [searchInput, setSearchInput] = useState('');
     const [searchQuery, setSearchQuery] = useState('');
     const [modalData, setModalData] = useState(null);
@@ -1054,9 +1085,11 @@
     const scrollProgress = useScrollProgress();
 
     const [statsRef, statsVisible] = useInView({ threshold: 0.2 });
-    const [facultiesRef, facultiesVisible] = useInView({ threshold: 0.08 });
+    const [auditRef, auditVisible] = useInView({ threshold: 0.1 });
     const [newsRef, newsVisible] = useInView({ threshold: 0.08 });
-    const [testiRef, testiVisible] = useInView({ threshold: 0.1 });
+    const [videosRef, videosVisible] = useInView({ threshold: 0.1 });
+    const [facultiesRef, facultiesVisible] = useInView({ threshold: 0.08 });
+    const [eventsRef, eventsVisible] = useInView({ threshold: 0.1 });
     const [partnersRef, partnersVisible] = useInView({ threshold: 0.1 });
 
     const t = (key, ...args) => {
@@ -1075,6 +1108,11 @@
       document.documentElement.lang = lang;
       document.title = t('page_title');
     }, [lang]);
+
+    useEffect(() => {
+      document.documentElement.classList.toggle('theme-dark', theme === 'dark');
+      localStorage.setItem('unec_theme', theme);
+    }, [theme]);
 
     useEffect(() => {
       document.documentElement.style.setProperty('--text-scale', scale);
@@ -1147,19 +1185,11 @@
       );
     }, [normalizedQuery, lang]);
 
-    const filteredTestimonials = useMemo(() => {
-      if (!normalizedQuery) return TESTIMONIALS_DATA;
-      return TESTIMONIALS_DATA.filter((item) =>
-        `${item.meta[lang]} ${item.quote[lang]}`.toLowerCase().includes(normalizedQuery)
-      );
-    }, [normalizedQuery, lang]);
-
     const totalSearchMatches =
       filteredFaculties.length +
       filteredNews.length +
       filteredEvents.length +
-      filteredAnnouncements.length +
-      filteredTestimonials.length;
+      filteredAnnouncements.length;
 
     const handleSearchSubmit = (e) => {
       e.preventDefault();
@@ -1194,33 +1224,28 @@
       announce(t('msg_reset'));
     };
 
+    const selectAuditSlide = (idx) => {
+      const next = (idx + AUDIT_SLIDES_DATA.length) % AUDIT_SLIDES_DATA.length;
+      setAuditIndex(next);
+      announce(t('msg_audit_changed', AUDIT_SLIDES_DATA[next].title[lang], next + 1, AUDIT_SLIDES_DATA.length));
+    };
+
+    const selectVideo = (idx) => {
+      const next = (idx + VIDEO_SLIDES_DATA.length) % VIDEO_SLIDES_DATA.length;
+      setVideoIndex(next);
+      announce(t('msg_video_changed', VIDEO_SLIDES_DATA[next].name, next + 1, VIDEO_SLIDES_DATA.length));
+    };
+
+    const activeAudit = AUDIT_SLIDES_DATA[auditIndex];
+    const activeVideo = VIDEO_SLIDES_DATA[videoIndex];
+    const featuredNews = filteredNews[0];
+    const secondaryNews = filteredNews.slice(1);
+
     return h(
       React.Fragment,
       null,
       h('a', { className: 'skip-link', href: '#main-content' }, t('skip_link')),
       h('div', { id: 'a11y-announcer', className: 'sr-only', 'aria-live': 'polite', 'aria-atomic': 'true' }, announcement),
-
-      h(
-        'aside',
-        { className: 'project-hub-bar', 'aria-label': 'Team 11 Project Navigation' },
-        h(
-          'div',
-          { className: 'container project-hub-inner' },
-          h(
-            'div',
-            null,
-            h('strong', null, 'Team 11 (Qrup 11) — Digital Accessibility: '),
-            h('span', null, 'Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova')
-          ),
-          h(
-            'nav',
-            { className: 'project-hub-links', 'aria-label': 'Project Deliverables' },
-            h('a', { className: 'hub-pill active', href: 'index.html', 'aria-current': 'page' }, t('hub_prototype')),
-            h('a', { className: 'hub-pill', href: 'project-report.html' }, t('hub_report')),
-            h('a', { className: 'hub-pill', href: 'presentation.html' }, t('hub_slides'))
-          )
-        )
-      ),
 
       h(
         'div',
@@ -1266,6 +1291,23 @@
                   )
                 )
               )
+            ),
+            h(
+              'button',
+              {
+                type: 'button',
+                className: 'theme-toggle-btn',
+                'aria-pressed': String(theme === 'dark'),
+                'aria-label': theme === 'dark' ? t('theme_dark') : t('theme_light'),
+                onClick: () => {
+                  const next = theme === 'dark' ? 'light' : 'dark';
+                  setTheme(next);
+                  announce(t(next === 'dark' ? 'msg_theme_dark' : 'msg_theme_light'));
+                }
+              },
+              h('span', { 'aria-hidden': 'true' }, theme === 'dark' ? '🌙' : '☀️'),
+              ' ',
+              theme === 'dark' ? t('theme_dark') : t('theme_light')
             ),
             h(
               'button',
@@ -1473,9 +1515,10 @@
                   h('li', null, h('a', { href: 'https://unec.edu.az/ikili-diplom-proqramlari', target: '_blank', rel: 'noopener noreferrer' }, t('nav_dual')))
                 )
               ),
+              h('li', { className: 'nav-item' }, h('a', { className: 'nav-link', href: '#audit-slider' }, t('nav_audit_slider'))),
               h('li', { className: 'nav-item' }, h('a', { className: 'nav-link', href: '#xeberler' }, t('nav_news'))),
-              h('li', { className: 'nav-item' }, h('a', { className: 'nav-link', href: '#elanlar' }, t('nav_announcements'))),
-              h('li', { className: 'nav-item' }, h('a', { className: 'nav-link', href: '#elaqe' }, t('nav_contact')))
+              h('li', { className: 'nav-item' }, h('a', { className: 'nav-link', href: '#videolar' }, t('nav_videos'))),
+              h('li', { className: 'nav-item' }, h('a', { className: 'nav-link', href: '#elanlar' }, t('nav_announcements')))
             ),
             h(
               'form',
@@ -1521,6 +1564,7 @@
             h(
               'div',
               { className: 'hero-animate' },
+              h('span', { className: 'hero-eyebrow' }, t('hero_eyebrow')),
               h('h1', { id: 'hero-heading' }, t('hero_title')),
               h('p', { className: 'hero-lead' }, t('hero_lead')),
               h(
@@ -1532,15 +1576,20 @@
             ),
             h(
               'aside',
-              { className: 'hero-quick-card hero-quick-animate', 'aria-labelledby': 'quick-links-heading' },
-              h('h2', { id: 'quick-links-heading' }, t('quick_title')),
+              { className: 'ada-callout-stack hero-quick-animate', 'aria-label': 'Featured Academic Highlights' },
               h(
-                'ul',
-                { className: 'quick-links-list' },
-                h('li', null, h('a', { href: 'https://kabinet.unec.edu.az/', target: '_blank', rel: 'noopener noreferrer' }, h('span', null, t('quick_portal')), h('span', { 'aria-hidden': 'true' }, '→'))),
-                h('li', null, h('a', { href: 'https://unec.edu.az/bakalavriat', target: '_blank', rel: 'noopener noreferrer' }, h('span', null, t('quick_bachelor')), h('span', { 'aria-hidden': 'true' }, '→'))),
-                h('li', null, h('a', { href: 'https://unec.edu.az/ikili-diplom-proqramlari', target: '_blank', rel: 'noopener noreferrer' }, h('span', null, t('quick_dual')), h('span', { 'aria-hidden': 'true' }, '→'))),
-                h('li', null, h('a', { href: '#elaqe' }, h('span', null, t('quick_hotline')), h('span', { 'aria-hidden': 'true' }, '→')))
+                'article',
+                { className: 'ada-callout-card' },
+                h('h2', null, t('callout1_title')),
+                h('p', null, t('callout1_desc')),
+                h('a', { className: 'ada-callout-link', href: '#fakulteler' }, t('callout1_link'))
+              ),
+              h(
+                'article',
+                { className: 'ada-callout-card' },
+                h('h2', null, t('callout2_title')),
+                h('p', null, t('callout2_desc')),
+                h('a', { className: 'ada-callout-link', href: 'https://unec.edu.az/ikili-diplom-proqramlari', target: '_blank', rel: 'noopener noreferrer' }, t('callout2_link'))
               )
             )
           )
@@ -1557,6 +1606,228 @@
               'ul',
               { className: 'stats-grid' },
               STATS_DATA.map((stat) => h(StatCard, { key: stat.id, stat, active: statsVisible, reducedMotion, t }))
+            )
+          )
+        ),
+
+        h(
+          'section',
+          { id: 'audit-slider', className: 'section section-alt', 'aria-labelledby': 'audit-slider-heading', ref: auditRef },
+          h(
+            'div',
+            { className: `container reveal ${auditVisible ? 'is-visible' : ''}` },
+            h(
+              'div',
+              { className: 'section-header' },
+              h(
+                'div',
+                null,
+                h('h2', { id: 'audit-slider-heading' }, t('audit_slider_title')),
+                h('p', { className: 'section-desc' }, t('audit_slider_desc'))
+              )
+            ),
+            h(
+              'div',
+              { className: 'video-slider-shell' },
+              h(
+                'div',
+                { key: activeAudit.id, className: reducedMotion ? '' : 'card-enter' },
+                h(
+                  'div',
+                  { style: { display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '10px', marginBottom: '14px' } },
+                  h('span', { className: 'video-student-badge' }, activeAudit.wcag),
+                  h('span', { style: { fontWeight: 700, color: 'var(--accent-gold)' } }, t('audit_slide_of', auditIndex + 1, AUDIT_SLIDES_DATA.length))
+                ),
+                h('h3', { className: 'audit-slide-title' }, activeAudit.title[lang]),
+                h(
+                  'div',
+                  { className: 'audit-compare-grid', style: { marginTop: '16px' } },
+                  h(
+                    'div',
+                    { className: 'audit-panel audit-panel-before' },
+                    h('span', { className: 'audit-panel-label' }, t('audit_before_label')),
+                    h('p', { style: { margin: 0, color: '#f3f4f6' } }, activeAudit.before[lang])
+                  ),
+                  h(
+                    'div',
+                    { className: 'audit-panel audit-panel-after' },
+                    h('span', { className: 'audit-panel-label' }, t('audit_after_label')),
+                    h('p', { style: { margin: 0, color: '#f3f4f6' } }, activeAudit.after[lang])
+                  )
+                )
+              ),
+              h(
+                'div',
+                { className: 'video-slider-controls' },
+                h(
+                  'div',
+                  { className: 'audit-dots-row', role: 'group', 'aria-label': 'Select audit problem slide' },
+                  AUDIT_SLIDES_DATA.map((item, idx) =>
+                    h(
+                      'button',
+                      {
+                        key: item.id,
+                        type: 'button',
+                        className: 'video-thumb-btn',
+                        'aria-current': idx === auditIndex ? 'true' : undefined,
+                        onClick: () => selectAuditSlide(idx)
+                      },
+                      h('span', { className: 'video-thumb-name' }, `${idx + 1}. ${item.title[lang]}`)
+                    )
+                  )
+                ),
+                h(
+                  'div',
+                  { style: { display: 'flex', gap: '8px' } },
+                  h('button', { type: 'button', className: 'btn btn-secondary', onClick: () => selectAuditSlide(auditIndex - 1) }, t('video_prev')),
+                  h('button', { type: 'button', className: 'btn btn-gold', onClick: () => selectAuditSlide(auditIndex + 1) }, t('video_next'))
+                )
+              )
+            )
+          )
+        ),
+
+        h(
+          'section',
+          { id: 'xeberler', className: 'section', 'aria-labelledby': 'news-heading', ref: newsRef },
+          h(
+            'div',
+            { className: `container reveal ${newsVisible ? 'is-visible' : ''}` },
+            h(
+              'div',
+              { className: 'section-header' },
+              h(
+                'div',
+                null,
+                h('h2', { id: 'news-heading' }, t('news_title')),
+                h('p', { className: 'section-desc' }, t('news_desc'))
+              )
+            ),
+            h(
+              'div',
+              { className: 'harvard-editorial-grid' },
+              featuredNews
+                ? h(
+                    'article',
+                    { className: 'harvard-feature-card' },
+                    h(
+                      'div',
+                      { style: { display: 'grid', gap: '12px' } },
+                      h('span', { className: 'badge' }, featuredNews.meta[lang]),
+                      h('h3', null, featuredNews.title[lang]),
+                      h('p', null, featuredNews.desc[lang])
+                    ),
+                    h('a', { className: 'card-link', href: featuredNews.url, target: '_blank', rel: 'noopener noreferrer' }, featuredNews.cta[lang])
+                  )
+                : null,
+              h(
+                'div',
+                { className: 'harvard-story-list' },
+                secondaryNews.map((item) =>
+                  h(
+                    'article',
+                    { key: item.id, className: 'harvard-story-item' },
+                    h('span', { className: 'card-meta' }, item.meta[lang]),
+                    h('h3', null, item.title[lang]),
+                    h('p', null, item.desc[lang]),
+                    h('a', { className: 'card-link', href: item.url, target: '_blank', rel: 'noopener noreferrer' }, item.cta[lang])
+                  )
+                )
+              )
+            )
+          )
+        ),
+
+        h(
+          'section',
+          { id: 'videolar', className: 'section section-alt', 'aria-labelledby': 'videos-heading', ref: videosRef },
+          h(
+            'div',
+            { className: `container reveal ${videosVisible ? 'is-visible' : ''}` },
+            h(
+              'div',
+              { className: 'section-header' },
+              h(
+                'div',
+                null,
+                h('h2', { id: 'videos-heading' }, t('videos_title')),
+                h('p', { className: 'section-desc' }, t('videos_desc'))
+              )
+            ),
+            h(
+              'div',
+              { className: 'video-slider-shell' },
+              h(
+                'div',
+                { className: 'video-slider-main' },
+                h(
+                  'div',
+                  { className: 'video-player-box' },
+                  h('video', {
+                    key: activeVideo.id,
+                    className: 'video-player-el',
+                    controls: true,
+                    preload: 'metadata',
+                    poster: activeVideo.cover,
+                    src: activeVideo.videoUrl,
+                    'aria-label': `${activeVideo.name} — ${activeVideo.country[lang]}`
+                  })
+                ),
+                h(
+                  'div',
+                  { className: 'video-info-box' },
+                  h('span', { className: 'video-student-badge' }, `${activeVideo.name} • ${activeVideo.country[lang]}`),
+                  h('blockquote', { className: 'video-quote' }, activeVideo.quote[lang]),
+                  h(
+                    'div',
+                    { style: { display: 'flex', flexWrap: 'wrap', gap: '10px' } },
+                    h(
+                      'button',
+                      {
+                        type: 'button',
+                        className: 'btn btn-gold',
+                        onClick: (e) => {
+                          lastTriggerRef.current = e.currentTarget;
+                          setModalData({ title: activeVideo.modalTitle[lang], body: activeVideo.modalBody[lang] });
+                        }
+                      },
+                      t('testi_btn')
+                    ),
+                    h(
+                      'button',
+                      { type: 'button', className: 'btn btn-secondary', onClick: () => selectVideo(videoIndex - 1) },
+                      t('video_prev')
+                    ),
+                    h(
+                      'button',
+                      { type: 'button', className: 'btn btn-secondary', onClick: () => selectVideo(videoIndex + 1) },
+                      t('video_next')
+                    )
+                  )
+                )
+              ),
+              h(
+                'div',
+                { className: 'video-slider-controls' },
+                h(
+                  'div',
+                  { className: 'video-thumbs-row', role: 'group', 'aria-label': 'Select student video' },
+                  VIDEO_SLIDES_DATA.map((v, idx) =>
+                    h(
+                      'button',
+                      {
+                        key: v.id,
+                        type: 'button',
+                        className: 'video-thumb-btn',
+                        'aria-current': idx === videoIndex ? 'true' : undefined,
+                        onClick: () => selectVideo(idx)
+                      },
+                      h('img', { className: 'video-thumb-img', src: v.cover, alt: v.name, width: 44, height: 44 }),
+                      h('span', { className: 'video-thumb-name' }, v.name)
+                    )
+                  )
+                )
+              )
             )
           )
         ),
@@ -1631,132 +1902,53 @@
 
         h(
           'section',
-          { id: 'xeberler', className: 'section section-alt', 'aria-labelledby': 'news-heading', ref: newsRef },
+          { id: 'elanlar', className: 'section section-alt', 'aria-labelledby': 'events-heading', ref: eventsRef },
           h(
             'div',
-            { className: `container two-col-grid reveal ${newsVisible ? 'is-visible' : ''}` },
-            h(
-              'div',
-              null,
-              h(
-                'div',
-                { className: 'section-header' },
-                h(
-                  'div',
-                  null,
-                  h('h2', { id: 'news-heading' }, t('news_title')),
-                  h('p', { className: 'section-desc' }, t('news_desc'))
-                )
-              ),
-              h(
-                'div',
-                { className: 'cards-grid', style: { gridTemplateColumns: '1fr' } },
-                filteredNews.map((item) =>
-                  h(
-                    'article',
-                    { key: item.id, className: 'card' },
-                    h(
-                      'div',
-                      null,
-                      h('span', { className: 'card-meta' }, item.meta[lang]),
-                      h('h3', null, item.title[lang]),
-                      h('p', null, item.desc[lang])
-                    ),
-                    h('a', { className: 'card-link', href: item.url, target: '_blank', rel: 'noopener noreferrer' }, item.cta[lang])
-                  )
-                )
-              )
-            ),
-            h(
-              'div',
-              { id: 'elanlar' },
-              h(
-                'div',
-                { className: 'section-header' },
-                h(
-                  'div',
-                  null,
-                  h('h2', null, t('events_title')),
-                  h('p', { className: 'section-desc' }, t('events_desc'))
-                )
-              ),
-              h(
-                'ul',
-                { className: 'event-list' },
-                filteredEvents.map((ev) =>
-                  h(
-                    'li',
-                    { key: ev.id, className: 'event-item' },
-                    h(
-                      'div',
-                      { className: 'event-date', 'aria-label': ev.ariaDate },
-                      h('span', { className: 'event-day' }, ev.day),
-                      h('span', { className: 'event-month' }, ev.month[lang])
-                    ),
-                    h(
-                      'div',
-                      null,
-                      h('h3', { style: { margin: '0 0 4px', fontSize: '1rem' } }, ev.title[lang]),
-                      h('p', { className: 'card-meta', style: { margin: 0 } }, ev.meta[lang])
-                    )
-                  )
-                ),
-                filteredAnnouncements.map((ann) =>
-                  h(
-                    'li',
-                    { key: ann.id, className: 'card' },
-                    h(
-                      'div',
-                      null,
-                      h('span', { className: 'badge' }, t('badge_announcement')),
-                      h('h3', null, ann.title[lang]),
-                      h('p', null, ann.desc[lang])
-                    ),
-                    h('a', { className: 'card-link', href: ann.url, target: '_blank', rel: 'noopener noreferrer' }, ann.cta[lang])
-                  )
-                )
-              )
-            )
-          )
-        ),
-
-        h(
-          'section',
-          { className: 'section', 'aria-labelledby': 'testimonials-heading', ref: testiRef },
-          h(
-            'div',
-            { className: `container reveal ${testiVisible ? 'is-visible' : ''}` },
+            { className: `container reveal ${eventsVisible ? 'is-visible' : ''}` },
             h(
               'div',
               { className: 'section-header' },
               h(
                 'div',
                 null,
-                h('h2', { id: 'testimonials-heading' }, t('testi_title')),
-                h('p', { className: 'section-desc' }, t('testi_desc'))
+                h('h2', { id: 'events-heading' }, t('events_title')),
+                h('p', { className: 'section-desc' }, t('events_desc'))
               )
             ),
             h(
-              'div',
-              { className: 'testimonials-grid' },
-              filteredTestimonials.map((item) =>
+              'ul',
+              { className: 'event-list' },
+              filteredEvents.map((ev) =>
                 h(
-                  'article',
-                  { key: item.id, className: 'testimonial-card' },
-                  h('div', { className: 'card-meta' }, item.meta[lang]),
-                  h('blockquote', { className: 'testimonial-quote' }, item.quote[lang]),
+                  'li',
+                  { key: ev.id, className: 'event-item' },
                   h(
-                    'button',
-                    {
-                      type: 'button',
-                      className: 'btn btn-secondary',
-                      onClick: (e) => {
-                        lastTriggerRef.current = e.currentTarget;
-                        setModalData({ title: item.modalTitle[lang], body: item.modalBody[lang] });
-                      }
-                    },
-                    t('testi_btn')
+                    'div',
+                    { className: 'event-date', 'aria-label': ev.ariaDate },
+                    h('span', { className: 'event-day' }, ev.day),
+                    h('span', { className: 'event-month' }, ev.month[lang])
+                  ),
+                  h(
+                    'div',
+                    null,
+                    h('h3', { style: { margin: '0 0 4px', fontSize: '1rem' } }, ev.title[lang]),
+                    h('p', { className: 'card-meta', style: { margin: 0 } }, ev.meta[lang])
                   )
+                )
+              ),
+              filteredAnnouncements.map((ann) =>
+                h(
+                  'li',
+                  { key: ann.id, className: 'card' },
+                  h(
+                    'div',
+                    null,
+                    h('span', { className: 'badge' }, t('badge_announcement')),
+                    h('h3', null, ann.title[lang]),
+                    h('p', null, ann.desc[lang])
+                  ),
+                  h('a', { className: 'card-link', href: ann.url, target: '_blank', rel: 'noopener noreferrer' }, ann.cta[lang])
                 )
               )
             )
@@ -1765,7 +1957,7 @@
 
         h(
           'section',
-          { className: 'section section-alt', 'aria-labelledby': 'partners-heading', ref: partnersRef },
+          { className: 'section', 'aria-labelledby': 'partners-heading', ref: partnersRef },
           h(
             'div',
             { className: `container reveal ${partnersVisible ? 'is-visible' : ''}` },
@@ -1794,6 +1986,28 @@
                   )
                 )
               )
+            )
+          )
+        ),
+
+        h(
+          'aside',
+          { className: 'project-hub-bar', 'aria-label': 'Team 11 Project Navigation' },
+          h(
+            'div',
+            { className: 'container project-hub-inner' },
+            h(
+              'div',
+              null,
+              h('strong', null, 'Team 11 (Qrup 11) — Digital Accessibility: '),
+              h('span', null, 'Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova')
+            ),
+            h(
+              'nav',
+              { className: 'project-hub-links', 'aria-label': 'Project Deliverables' },
+              h('a', { className: 'hub-pill active', href: 'index.html', 'aria-current': 'page' }, t('hub_prototype')),
+              h('a', { className: 'hub-pill', href: 'project-report.html' }, t('hub_report')),
+              h('a', { className: 'hub-pill', href: 'presentation.html' }, t('hub_slides'))
             )
           )
         )
@@ -1901,6 +2115,12 @@
             'div',
             { className: 'footer-bottom' },
             h('span', null, t('footer_copy')),
+            h(
+              'div',
+              { style: { display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center' } },
+              h('a', { href: 'project-report.html', style: { color: 'var(--accent-gold)', fontWeight: 600, textDecoration: 'underline' } }, t('hub_report')),
+              h('a', { href: 'presentation.html', style: { color: 'var(--accent-gold)', fontWeight: 600, textDecoration: 'underline' } }, t('hub_slides'))
+            ),
             h('span', null, 'Esmira Abbasova • Fəridə Cabbarova • Humay Piriyeva • Aysu Mamedova • Aslı Bağırova')
           )
         )

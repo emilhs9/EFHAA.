@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Team 11 — UNEC Veb Audit, Checklist, Test Nəticələri və Müqayisə</title>
   <link rel="stylesheet" href="styles.css">
+  <script>
+    if (localStorage.getItem('unec_theme') === 'dark') {
+      document.documentElement.classList.add('theme-dark');
+    }
+  </script>
   <style>
     .report-nav {
       display: flex;
@@ -85,21 +90,21 @@
 <body>
   <a class="skip-link" href="#main-content">Əsas məzmuna keç</a>
 
-  <aside class="project-hub-bar" aria-label="Team 11 Layihə Naviqasiyası">
-    <div class="container project-hub-inner">
-      <div>
-        <strong>Team 11 (Qrup 11) — Digital Accessibility:</strong>
-        <span>Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova</span>
-      </div>
-      <nav class="project-hub-links" aria-label="Layihə sənədləri">
-        <a class="hub-pill" href="index.html">Yenidən Dizayn (Prototip)</a>
-        <a class="hub-pill active" href="project-report.html" aria-current="page">Audit, Checklist, Test &amp; Müqayisə</a>
-        <a class="hub-pill" href="presentation.html">Final Təqdimat (Slaydlar)</a>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="index.html" aria-label="UNEC Home">
+        <img class="brand-logo-img" src="assets/logos/unec-logo.png" alt="UNEC official logo" width="107" height="44">
+        <span class="brand-text">
+          <span class="brand-subtitle">Audit, Checklist &amp; Testing Report</span>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation" style="display:flex; gap:8px; align-items:center;">
+        <a class="btn btn-primary" href="index.html">← UNEC Site</a>
       </nav>
     </div>
-  </aside>
+  </header>
 
-  <header class="hero" style="padding: 40px 0;">
+  <section class="hero" style="padding: 40px 0;">
     <div class="container">
       <h1 style="max-width: 32ch;">UNEC Veb Platformasının Əlçatanlıq Auditi və Test Hesabatı</h1>
       <p class="hero-lead">
@@ -113,7 +118,7 @@
         <a class="btn btn-secondary" href="#comparison">5. Orijinal vs. Yenidən Dizayn</a>
       </nav>
     </div>
-  </header>
+  </section>
 
   <main id="main-content" tabindex="-1">
     <section id="audit" class="section" aria-labelledby="audit-heading">
@@ -481,6 +486,20 @@
       </div>
     </section>
   </main>
+
+  <aside class="project-hub-bar" aria-label="Team 11 Layihə Naviqasiyası">
+    <div class="container project-hub-inner">
+      <div>
+        <strong>Team 11 (Qrup 11) — Digital Accessibility:</strong>
+        <span>Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova</span>
+      </div>
+      <nav class="project-hub-links" aria-label="Layihə sənədləri">
+        <a class="hub-pill" href="index.html">Yenidən Dizayn (Prototip)</a>
+        <a class="hub-pill active" href="project-report.html" aria-current="page">Audit, Checklist, Test &amp; Müqayisə</a>
+        <a class="hub-pill" href="presentation.html">Final Təqdimat (Slaydlar)</a>
+      </nav>
+    </div>
+  </aside>
 
   <footer class="site-footer">
     <div class="container footer-bottom" style="border-top: none; padding-top: 0;">

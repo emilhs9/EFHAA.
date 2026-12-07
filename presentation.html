@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Team 11 — Final Presentation (PDF Slider)</title>
   <link rel="stylesheet" href="styles.css">
+  <script>
+    if (localStorage.getItem('unec_theme') === 'dark') {
+      document.documentElement.classList.add('theme-dark');
+    }
+  </script>
   <style>
     body {
       background: #071930;
@@ -156,6 +161,36 @@
       border-radius: 12px;
       padding: 24px;
       text-align: left;
+    }
+    @media (max-width: 600px) {
+      .deck-shell {
+        padding: 12px;
+        gap: 12px;
+      }
+      .deck-toolbar {
+        padding: 10px 12px;
+      }
+      .stage-wrap {
+        min-height: 240px;
+        padding: 10px;
+      }
+      .slide-canvas {
+        max-height: 55vh;
+      }
+      .deck-controls {
+        padding: 10px 12px;
+      }
+      .deck-controls-inner {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+      }
+      .deck-controls-inner > div {
+        width: 100%;
+      }
+      .deck-controls-inner .btn {
+        flex: 1;
+      }
     }
   </style>
 </head>
@@ -450,23 +485,21 @@
           null,
           h('div', { className: 'sr-only', 'aria-live': 'polite' }, announcement),
           h(
-            'aside',
-            { className: 'project-hub-bar', 'aria-label': 'Team 11 Project Navigation' },
+            'header',
+            { className: 'site-header' },
             h(
               'div',
-              { className: 'container project-hub-inner' },
+              { className: 'container header-main' },
               h(
-                'div',
-                null,
-                h('strong', null, 'Team 11 (Qrup 11) — Digital Accessibility: '),
-                h('span', null, 'Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova')
+                'a',
+                { className: 'brand', href: 'index.html', 'aria-label': 'UNEC Home' },
+                h('img', { className: 'brand-logo-img', src: 'assets/logos/unec-logo.png', alt: 'UNEC official logo', width: 107, height: 44 }),
+                h('span', { className: 'brand-text' }, h('span', { className: 'brand-subtitle' }, t('hub_slides')))
               ),
               h(
                 'nav',
-                { className: 'project-hub-links', 'aria-label': 'Project Deliverables' },
-                h('a', { className: 'hub-pill', href: 'index.html' }, t('hub_prototype')),
-                h('a', { className: 'hub-pill', href: 'project-report.html' }, t('hub_report')),
-                h('a', { className: 'hub-pill active', href: 'presentation.html', 'aria-current': 'page' }, t('hub_slides'))
+                { 'aria-label': 'Primary navigation' },
+                h('a', { className: 'btn btn-primary', href: 'index.html' }, '← UNEC')
               )
             )
           ),
@@ -588,6 +621,27 @@
                   )
                 )
               : null
+          ),
+          h(
+            'aside',
+            { className: 'project-hub-bar', 'aria-label': 'Team 11 Project Navigation' },
+            h(
+              'div',
+              { className: 'container project-hub-inner' },
+              h(
+                'div',
+                null,
+                h('strong', null, 'Team 11 (Qrup 11) — Digital Accessibility: '),
+                h('span', null, 'Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova')
+              ),
+              h(
+                'nav',
+                { className: 'project-hub-links', 'aria-label': 'Project Deliverables' },
+                h('a', { className: 'hub-pill', href: 'index.html' }, t('hub_prototype')),
+                h('a', { className: 'hub-pill', href: 'project-report.html' }, t('hub_report')),
+                h('a', { className: 'hub-pill active', href: 'presentation.html', 'aria-current': 'page' }, t('hub_slides'))
+              )
+            )
           ),
           h(
             'footer',
