@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team 11 — Final Presentation (PDF Slider)</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      background: #071930;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .deck-shell {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      max-width: 1180px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 20px;
+      gap: 16px;
+    }
+    .deck-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 12px 16px;
+    }
+    .deck-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .deck-badge {
+      background: var(--accent-gold);
+      color: #0b2545;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .deck-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .stage-wrap {
+      position: relative;
+      background: #0b1628;
+      border: 2px solid var(--accent-gold);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 520px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .slide-canvas-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+    .slide-canvas-frame.anim-next {
+      animation: slideInNext 0.32s var(--ease-out) both;
+    }
+    .slide-canvas-frame.anim-prev {
+      animation: slideInPrev 0.32s var(--ease-out) both;
+    }
+    @keyframes slideInNext {
+      from { opacity: 0; transform: translateX(28px) scale(0.985); }
+      to { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    @keyframes slideInPrev {
+      from { opacity: 0; transform: translateX(-28px) scale(0.985); }
+      to { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    .slide-canvas {
+      max-width: 100%;
+      max-height: 70vh;
+      height: auto;
+      border-radius: 8px;
+      background: #ffffff;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+    .thumbs-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding: 10px 4px;
+      scrollbar-width: thin;
+    }
+    .thumb-btn {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      cursor: pointer;
+      min-width: 96px;
+      transition: transform 0.18s var(--ease-out), border-color 0.18s var(--ease-out), background-color 0.18s var(--ease-out);
+    }
+    .thumb-btn:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.16);
+    }
+    .thumb-btn[aria-current="true"] {
+      border-color: var(--accent-gold);
+      background: rgba(245, 183, 0, 0.18);
+    }
+    .thumb-canvas {
+      width: 84px;
+      height: auto;
+      border-radius: 4px;
+      background: #ffffff;
+    }
+    .thumb-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .deck-controls {
+      background: #0b2545;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 12px 20px;
+    }
+    .deck-controls-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .deck-error-box {
+      max-width: 620px;
+      background: #ffffff;
+      color: #111827;
+      border-radius: 12px;
+      padding: 24px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div id="presentation-root"></div>
+
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="pdf-slides-config.js"></script>
+  <script>
+    (() => {
+      'use strict';
+
+      const { createElement: h, useState, useEffect, useRef } = React;
+
+      if (window.pdfjsLib) {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc =
+          'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      }
+
+      const I18N = {
+        en: {
+          hub_prototype: 'Redesigned Prototype',
+          hub_report: 'Audit, Checklist, Testing & Comparison',
+          hub_slides: 'Final Presentation (Slides)',
+          loading: 'Loading presentation PDF slides...',
+          slide_of: (c, t) => `Slide ${c} / ${t}`,
+          keyboard_hint: 'Keyboard: ← / → arrows',
+          prev: '← Previous',
+          next: 'Next →',
+          add_pdf: '+ Add PDF to Slider',
+          fullscreen: 'Fullscreen',
+          exit_fullscreen: 'Exit Fullscreen',
+          reduce_motion: 'Reduce Motion',
+          pdfs_loaded: (n) => `${n} PDF deck(s)`,
+          cors_title: 'Open via Local Server or Select PDF File',
+          cors_desc: 'Browsers block automatic local PDF loading over file://. Serve this folder over HTTP (e.g. Live Server or python -m http.server) or select the PDF file directly below to append its slides.',
+          select_pdf: 'Choose PDF File(s)'
+        },
+        az: {
+          hub_prototype: 'Yenidən Dizayn (Prototip)',
+          hub_report: 'Audit, Checklist, Test & Müqayisə',
+          hub_slides: 'Final Təqdimat (Slaydlar)',
+          loading: 'Təqdimat PDF slaydları yüklənir...',
+          slide_of: (c, t) => `Slayd ${c} / ${t}`,
+          keyboard_hint: 'Klaviatura: ← / → oxları',
+          prev: '← Əvvəlki',
+          next: 'Növbəti →',
+          add_pdf: '+ Slaydera PDF Əlavə Et',
+          fullscreen: 'Tam Ekran',
+          exit_fullscreen: 'Tam Ekrandan Çıx',
+          reduce_motion: 'Hərəkəti Azalt',
+          pdfs_loaded: (n) => `${n} PDF sənəd`,
+          cors_title: 'Lokal Serverlə Açın və ya PDF Faylını Seçin',
+          cors_desc: 'Brauzerlər file:// üzərindən avtomatik PDF oxunmasını bloklayır. Qovluğu HTTP serverlə açın və ya aşağıdakı düymə ilə PDF faylını seçib slaydera əlavə edin.',
+          select_pdf: 'PDF Fayl(lar)ı Seç'
+        },
+        ru: {
+          hub_prototype: 'Обновлённый прототип',
+          hub_report: 'Аудит, Чек-лист, Тесты и Сравнение',
+          hub_slides: 'Финальная презентация',
+          loading: 'Загрузка PDF-слайдов...',
+          slide_of: (c, t) => `Слайд ${c} / ${t}`,
+          keyboard_hint: 'Клавиатура: ← / →',
+          prev: '← Назад',
+          next: 'Вперёд →',
+          add_pdf: '+ Добавить PDF',
+          fullscreen: 'На весь экран',
+          exit_fullscreen: 'Выйти из полноэкранного режима',
+          reduce_motion: 'Уменьшить анимацию',
+          pdfs_loaded: (n) => `PDF документов: ${n}`,
+          cors_title: 'Откройте через локальный сервер или выберите PDF',
+          cors_desc: 'Браузеры блокируют загрузку PDF по file://. Запустите локальный сервер или выберите PDF-файл вручную ниже.',
+          select_pdf: 'Выбрать PDF'
+        },
+        tr: {
+          hub_prototype: 'Yeniden Tasarım (Prototip)',
+          hub_report: 'Denetim, Kontrol Listesi, Test ve Karşılaştırma',
+          hub_slides: 'Final Sunumu',
+          loading: 'PDF slaytları yükleniyor...',
+          slide_of: (c, t) => `Slayt ${c} / ${t}`,
+          keyboard_hint: 'Klavye: ← / → okları',
+          prev: '← Önceki',
+          next: 'Sonraki →',
+          add_pdf: '+ Slayta PDF Ekle',
+          fullscreen: 'Tam Ekran',
+          exit_fullscreen: 'Tam Ekrandan Çık',
+          reduce_motion: 'Hareketi Azalt',
+          pdfs_loaded: (n) => `${n} PDF belgesi`,
+          cors_title: 'Yerel Sunucu ile Açın veya PDF Seçin',
+          cors_desc: 'Tarayıcılar file:// üzerinden otomatik PDF yüklemeyi engeller. Yerel sunucu kullanın veya aşağıdan PDF dosyasını seçin.',
+          select_pdf: 'PDF Dosyası Seç'
+        }
+      };
+
+      const ThumbItem = ({ slide, index, isCurrent, onSelect }) => {
+        const canvasRef = useRef(null);
+
+        useEffect(() => {
+          let cancelled = false;
+          const renderThumb = async () => {
+            const canvas = canvasRef.current;
+            if (!canvas || !slide) return;
+            const page = await slide.pdfDoc.getPage(slide.pageNum);
+            if (cancelled) return;
+            const viewport = page.getViewport({ scale: 0.22 });
+            canvas.width = viewport.width;
+            canvas.height = viewport.height;
+            const ctx = canvas.getContext('2d');
+            await page.render({ canvasContext: ctx, viewport }).promise;
+          };
+          renderThumb().catch(() => {});
+          return () => {
+            cancelled = true;
+          };
+        }, [slide]);
+
+        return h(
+          'button',
+          {
+            type: 'button',
+            className: 'thumb-btn',
+            'aria-current': isCurrent ? 'true' : undefined,
+            'aria-label': `Slide ${index + 1}: ${slide.deckTitle}`,
+            onClick: () => onSelect(index)
+          },
+          h('canvas', { ref: canvasRef, className: 'thumb-canvas' }),
+          h('span', { className: 'thumb-label' }, `${index + 1}`)
+        );
+      };
+
+      const PresentationApp = () => {
+        const [lang, setLang] = useState(() => {
+          const saved = localStorage.getItem('unec_lang');
+          return saved && I18N[saved] ? saved : 'en';
+        });
+        const [reducedMotion, setReducedMotion] = useState(() => localStorage.getItem('unec_motion') === 'true');
+        const [decksCount, setDecksCount] = useState(0);
+        const [slides, setSlides] = useState([]);
+        const [currentIndex, setCurrentIndex] = useState(0);
+        const [direction, setDirection] = useState('next');
+        const [loading, setLoading] = useState(true);
+        const [loadError, setLoadError] = useState(false);
+        const [isFullscreen, setIsFullscreen] = useState(false);
+        const [announcement, setAnnouncement] = useState('');
+
+        const mainCanvasRef = useRef(null);
+        const stageRef = useRef(null);
+        const fileInputRef = useRef(null);
+
+        const t = (key, ...args) => {
+          const dict = I18N[lang] || I18N.en;
+          const val = dict[key] !== undefined ? dict[key] : I18N.en[key];
+          return typeof val === 'function' ? val(...args) : val;
+        };
+
+        useEffect(() => {
+          localStorage.setItem('unec_lang', lang);
+          document.documentElement.lang = lang;
+        }, [lang]);
+
+        useEffect(() => {
+          document.documentElement.classList.toggle('a11y-reduced-motion', reducedMotion);
+          localStorage.setItem('unec_motion', String(reducedMotion));
+        }, [reducedMotion]);
+
+        const appendPdfSource = async (source, title) => {
+          if (!window.pdfjsLib) return 0;
+          const task = window.pdfjsLib.getDocument(source);
+          const pdfDoc = await task.promise;
+          const newSlides = [];
+          for (let pageNum = 1; pageNum <= pdfDoc.numPages; pageNum += 1) {
+            newSlides.push({
+              id: `${title}-${pageNum}-${Math.random().toString(36).slice(2, 7)}`,
+              deckTitle: title,
+              pageNum,
+              totalInDeck: pdfDoc.numPages,
+              pdfDoc
+            });
+          }
+          setSlides((prev) => [...prev, ...newSlides]);
+          setDecksCount((prev) => prev + 1);
+          return newSlides.length;
+        };
+
+        useEffect(() => {
+          let cancelled = false;
+          const loadConfiguredPdfs = async () => {
+            setLoading(true);
+            setLoadError(false);
+            const entries = Array.isArray(window.PDF_SLIDES_CONFIG) ? window.PDF_SLIDES_CONFIG : [];
+            let loadedAny = false;
+            for (const entry of entries) {
+              if (cancelled) break;
+              try {
+                await appendPdfSource(encodeURI(entry.src), entry.title);
+                loadedAny = true;
+              } catch (_) {
+              }
+            }
+            if (!cancelled) {
+              setLoading(false);
+              if (!loadedAny && entries.length > 0) {
+                setLoadError(true);
+              }
+            }
+          };
+          loadConfiguredPdfs();
+          return () => {
+            cancelled = true;
+          };
+        }, []);
+
+        useEffect(() => {
+          let renderTask = null;
+          const renderCurrentSlide = async () => {
+            const slide = slides[currentIndex];
+            const canvas = mainCanvasRef.current;
+            if (!slide || !canvas) return;
+            const page = await slide.pdfDoc.getPage(slide.pageNum);
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            const baseViewport = page.getViewport({ scale: 1 });
+            const targetScale = Math.min(1.8, (1080 / baseViewport.width)) * dpr;
+            const viewport = page.getViewport({ scale: targetScale });
+            canvas.width = viewport.width;
+            canvas.height = viewport.height;
+            const ctx = canvas.getContext('2d');
+            renderTask = page.render({ canvasContext: ctx, viewport });
+            await renderTask.promise;
+            setAnnouncement(`${t('slide_of', currentIndex + 1, slides.length)} — ${slide.deckTitle}`);
+          };
+          renderCurrentSlide().catch(() => {});
+          return () => {
+            if (renderTask && typeof renderTask.cancel === 'function') {
+              renderTask.cancel();
+            }
+          };
+        }, [slides, currentIndex, lang]);
+
+        const goTo = (nextIdx) => {
+          if (slides.length === 0) return;
+          const clamped = Math.max(0, Math.min(nextIdx, slides.length - 1));
+          if (clamped === currentIndex) return;
+          setDirection(clamped > currentIndex ? 'next' : 'prev');
+          setCurrentIndex(clamped);
+        };
+
+        useEffect(() => {
+          const onKeyDown = (e) => {
+            if (e.key === 'ArrowRight') goTo(currentIndex + 1);
+            if (e.key === 'ArrowLeft') goTo(currentIndex - 1);
+            if (e.key === 'Home') goTo(0);
+            if (e.key === 'End') goTo(slides.length - 1);
+          };
+          const onFsChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
+          document.addEventListener('keydown', onKeyDown);
+          document.addEventListener('fullscreenchange', onFsChange);
+          return () => {
+            document.removeEventListener('keydown', onKeyDown);
+            document.removeEventListener('fullscreenchange', onFsChange);
+          };
+        }, [currentIndex, slides.length]);
+
+        const handleFileUpload = async (e) => {
+          const files = Array.from(e.target.files || []);
+          if (files.length === 0) return;
+          setLoadError(false);
+          setLoading(true);
+          for (const file of files) {
+            const buffer = await file.arrayBuffer();
+            const cleanTitle = file.name.replace(/\.pdf$/i, '');
+            await appendPdfSource({ data: new Uint8Array(buffer) }, cleanTitle);
+          }
+          setLoading(false);
+          e.target.value = '';
+        };
+
+        const toggleFullscreen = () => {
+          if (!document.fullscreenElement) {
+            stageRef.current?.requestFullscreen?.();
+          } else {
+            document.exitFullscreen?.();
+          }
+        };
+
+        const currentSlide = slides[currentIndex];
+        const animClass = reducedMotion ? '' : direction === 'next' ? 'anim-next' : 'anim-prev';
+
+        return h(
+          React.Fragment,
+          null,
+          h('div', { className: 'sr-only', 'aria-live': 'polite' }, announcement),
+          h(
+            'aside',
+            { className: 'project-hub-bar', 'aria-label': 'Team 11 Project Navigation' },
+            h(
+              'div',
+              { className: 'container project-hub-inner' },
+              h(
+                'div',
+                null,
+                h('strong', null, 'Team 11 (Qrup 11) — Digital Accessibility: '),
+                h('span', null, 'Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova')
+              ),
+              h(
+                'nav',
+                { className: 'project-hub-links', 'aria-label': 'Project Deliverables' },
+                h('a', { className: 'hub-pill', href: 'index.html' }, t('hub_prototype')),
+                h('a', { className: 'hub-pill', href: 'project-report.html' }, t('hub_report')),
+                h('a', { className: 'hub-pill active', href: 'presentation.html', 'aria-current': 'page' }, t('hub_slides'))
+              )
+            )
+          ),
+          h(
+            'main',
+            { className: 'deck-shell', ref: stageRef },
+            h(
+              'div',
+              { className: 'deck-toolbar' },
+              h(
+                'div',
+                { className: 'deck-meta' },
+                h('span', { className: 'deck-badge' }, t('pdfs_loaded', decksCount)),
+                currentSlide
+                  ? h(
+                      'span',
+                      { style: { fontWeight: 700 } },
+                      `${currentSlide.deckTitle} (${currentSlide.pageNum}/${currentSlide.totalInDeck})`
+                    )
+                  : null
+              ),
+              h(
+                'div',
+                { className: 'deck-actions' },
+                ['en', 'az', 'ru', 'tr'].map((code) =>
+                  h(
+                    'button',
+                    {
+                      key: code,
+                      type: 'button',
+                      className: 'lang-btn',
+                      'aria-current': lang === code ? 'true' : undefined,
+                      onClick: () => setLang(code)
+                    },
+                    code.toUpperCase()
+                  )
+                ),
+                h(
+                  'button',
+                  {
+                    type: 'button',
+                    className: 'btn btn-secondary',
+                    'aria-pressed': String(reducedMotion),
+                    onClick: () => setReducedMotion((v) => !v)
+                  },
+                  t('reduce_motion')
+                ),
+                h(
+                  'button',
+                  {
+                    type: 'button',
+                    className: 'btn btn-gold',
+                    onClick: () => fileInputRef.current?.click()
+                  },
+                  t('add_pdf')
+                ),
+                h('input', {
+                  ref: fileInputRef,
+                  type: 'file',
+                  accept: 'application/pdf',
+                  multiple: true,
+                  className: 'sr-only',
+                  'aria-label': t('select_pdf'),
+                  onChange: handleFileUpload
+                }),
+                h(
+                  'button',
+                  { type: 'button', className: 'btn btn-secondary', onClick: toggleFullscreen },
+                  isFullscreen ? t('exit_fullscreen') : t('fullscreen')
+                )
+              )
+            ),
+            h(
+              'div',
+              { className: 'stage-wrap' },
+              loading && slides.length === 0
+                ? h('p', { style: { fontSize: '1.1rem', fontWeight: 700 } }, t('loading'))
+                : loadError && slides.length === 0
+                  ? h(
+                      'div',
+                      { className: 'deck-error-box' },
+                      h('h1', { style: { marginTop: 0, fontSize: '1.35rem', color: '#0b2545' } }, t('cors_title')),
+                      h('p', { style: { color: '#374151' } }, t('cors_desc')),
+                      h(
+                        'button',
+                        {
+                          type: 'button',
+                          className: 'btn btn-primary',
+                          onClick: () => fileInputRef.current?.click()
+                        },
+                        t('select_pdf')
+                      )
+                    )
+                  : h(
+                      'div',
+                      { key: currentIndex, className: `slide-canvas-frame ${animClass}` },
+                      h('canvas', {
+                        ref: mainCanvasRef,
+                        className: 'slide-canvas',
+                        role: 'img',
+                        'aria-label': currentSlide
+                          ? `${t('slide_of', currentIndex + 1, slides.length)} — ${currentSlide.deckTitle}`
+                          : 'Presentation slide'
+                      })
+                    )
+            ),
+            slides.length > 0
+              ? h(
+                  'nav',
+                  { className: 'thumbs-strip', 'aria-label': 'Slide thumbnails' },
+                  slides.map((s, idx) =>
+                    h(ThumbItem, {
+                      key: s.id,
+                      slide: s,
+                      index: idx,
+                      isCurrent: idx === currentIndex,
+                      onSelect: goTo
+                    })
+                  )
+                )
+              : null
+          ),
+          h(
+            'footer',
+            { className: 'deck-controls', 'aria-label': 'Slide navigation controls' },
+            h(
+              'div',
+              { className: 'deck-controls-inner' },
+              h(
+                'div',
+                { style: { display: 'flex', gap: '10px' } },
+                h(
+                  'button',
+                  {
+                    type: 'button',
+                    className: 'btn btn-secondary',
+                    disabled: currentIndex === 0 || slides.length === 0,
+                    onClick: () => goTo(currentIndex - 1)
+                  },
+                  t('prev')
+                ),
+                h(
+                  'button',
+                  {
+                    type: 'button',
+                    className: 'btn btn-gold',
+                    disabled: currentIndex >= slides.length - 1 || slides.length === 0,
+                    onClick: () => goTo(currentIndex + 1)
+                  },
+                  t('next')
+                )
+              ),
+              h(
+                'span',
+                { style: { fontWeight: 700 } },
+                slides.length > 0
+                  ? `${t('slide_of', currentIndex + 1, slides.length)} (${t('keyboard_hint')})`
+                  : t('keyboard_hint')
+              )
+            )
+          )
+        );
+      };
+
+      ReactDOM.createRoot(document.getElementById('presentation-root')).render(h(PresentationApp));
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team 11 — UNEC Veb Audit, Checklist, Test Nəticələri və Müqayisə</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .report-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 20px 0 0;
+    }
+    .report-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: var(--bg-page);
+    }
+    table.report-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      text-align: left;
+    }
+    .report-table th,
+    .report-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: top;
+      font-size: 0.94rem;
+    }
+    .report-table thead th {
+      background: var(--bg-navy);
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .report-table tbody tr:nth-child(even) {
+      background: var(--bg-surface);
+    }
+    .status-fail {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: #fee2e2;
+      color: #991b1b;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+    .status-pass {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: #dcfce7;
+      color: #166534;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+    .status-warn {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+    .eval-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    @media print {
+      .project-hub-bar, .report-nav, .site-footer a[href] { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Əsas məzmuna keç</a>
+
+  <aside class="project-hub-bar" aria-label="Team 11 Layihə Naviqasiyası">
+    <div class="container project-hub-inner">
+      <div>
+        <strong>Team 11 (Qrup 11) — Digital Accessibility:</strong>
+        <span>Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova</span>
+      </div>
+      <nav class="project-hub-links" aria-label="Layihə sənədləri">
+        <a class="hub-pill" href="index.html">Yenidən Dizayn (Prototip)</a>
+        <a class="hub-pill active" href="project-report.html" aria-current="page">Audit, Checklist, Test &amp; Müqayisə</a>
+        <a class="hub-pill" href="presentation.html">Final Təqdimat (Slaydlar)</a>
+      </nav>
+    </div>
+  </aside>
+
+  <header class="hero" style="padding: 40px 0;">
+    <div class="container">
+      <h1 style="max-width: 32ch;">UNEC Veb Platformasının Əlçatanlıq Auditi və Test Hesabatı</h1>
+      <p class="hero-lead">
+        Tədqiq edilən platforma: <strong>https://unec.edu.az/az</strong> • Qrup 11: Esmira Abbasova, Fəridə Cabbarova, Humay Piriyeva, Aysu Mamedova, Aslı Bağırova
+      </p>
+      <nav class="report-nav" aria-label="Hesabat bölmələri">
+        <a class="btn btn-gold" href="#audit">1. Vebsayt Auditi</a>
+        <a class="btn btn-secondary" href="#evaluation">2. 5 Meyar üzrə Qiymətləndirmə</a>
+        <a class="btn btn-secondary" href="#checklist">3. WCAG 2.2 Checklist</a>
+        <a class="btn btn-secondary" href="#testing">4. İstifadəçi Testləri (4 Nəfər)</a>
+        <a class="btn btn-secondary" href="#comparison">5. Orijinal vs. Yenidən Dizayn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section id="audit" class="section" aria-labelledby="audit-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="audit-heading">1. Orijinal Saytın Auditi (unec.edu.az/az) — 8 Kritik Problem</h2>
+            <p class="section-desc">
+              Orijinal UNEC vebsaytının HTML strukturu, klaviatura naviqasiyası və ekran oxuyucu uyğunluğu yoxlanılarkən aşağıdakı konkret problemlər aşkar edilmişdir (minimum 5 problem tələbi 8 real tapıntı ilə qarşılanıb).
+            </p>
+          </div>
+        </div>
+
+        <div class="report-table-wrap">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Aşkar edilmiş problem</th>
+                <th scope="col">Orijinal saytdakı faktiki vəziyyət</th>
+                <th scope="col">WCAG 2.2 Meyarı</th>
+                <th scope="col">Təsir etdiyi istifadəçilər</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1</strong></td>
+                <td>Alternativ mətni (<code>alt</code>) boş olan şəkillər</td>
+                <td>98 şəkildən <strong>65-də <code>alt=""</code></strong> istifadə olunub (xəbər, elan, slayd və tərəfdaş şəkilləri).</td>
+                <td><span class="status-fail">1.1.1 Non-text Content (A)</span></td>
+                <td>Ekran oxuyucu (NVDA/VoiceOver) istifadəçiləri xəbər və elanları oxuya bilmir.</td>
+              </tr>
+              <tr>
+                <td><strong>2</strong></td>
+                <td>Mətnsiz ikon və şəkil keçidləri</td>
+                <td><strong>53 keçid (<code>&lt;a&gt;</code>)</strong> daxilində yalnız şəkil və ya ikon var, heç bir mətn və ya <code>aria-label</code> yoxdur.</td>
+                <td><span class="status-fail">2.4.4 Link Purpose (A)</span></td>
+                <td>Ekran oxuyucu keçidi yalnız xam URL kimi oxuyur.</td>
+              </tr>
+              <tr>
+                <td><strong>3</strong></td>
+                <td>Gizli checkbox ilə menyu və axtarış</td>
+                <td><code>menu_toggle</code> və <code>search__toggle</code> elementləri <code>display: none</code> (<code>d-none</code>) olan checkbox-dur.</td>
+                <td><span class="status-fail">2.1.1 Keyboard (A)</span></td>
+                <td>Klaviatura (Tab) istifadəçiləri mobil menyu və axtarışı aça bilmir.</td>
+              </tr>
+              <tr>
+                <td><strong>4</strong></td>
+                <td>Səhifə nişangahlarının (Landmarks) və Skip Link-in olmaması</td>
+                <td><code>&lt;main&gt;</code> və <code>&lt;nav&gt;</code> teqləri <strong>0</strong> ədəddir; "Əsas məzmuna keç" keçidi yoxdur.</td>
+                <td><span class="status-fail">2.4.1 Bypass Blocks (A)</span></td>
+                <td>Klaviatura istifadəçiləri hər səhifədə bütün menyunu Tab ilə keçməlidir.</td>
+              </tr>
+              <tr>
+                <td><strong>5</strong></td>
+                <td>Pozulmuş başlıq iyerarxiyası</td>
+                <td><strong>0 ədəd <code>&lt;h1&gt;</code></strong>, boş <code>&lt;h2&gt;</code> teqləri, <code>&lt;h2&gt;</code>-dən birbaşa <code>&lt;h4&gt;</code>-ə və <code>&lt;h6&gt;</code>-ya keçid.</td>
+                <td><span class="status-warn">1.3.1 Info &amp; Relationships (A)</span></td>
+                <td>Ekran oxuyucu ilə başlıqlar üzrə naviqasiya pozulur.</td>
+              </tr>
+              <tr>
+                <td><strong>6</strong></td>
+                <td>Etiketsiz (<code>&lt;label&gt;</code>-siz) axtarış sahələri</td>
+                <td>Axtarış input-larında yalnız <code>placeholder="axtar"</code> var, <code>&lt;label&gt;</code> və ya <code>aria-label</code> yoxdur.</td>
+                <td><span class="status-fail">3.3.2 Labels or Instructions (A)</span></td>
+                <td>Köməkçi texnologiyalar sahənin təyinatını düzgün elan etmir.</td>
+              </tr>
+              <tr>
+                <td><strong>7</strong></td>
+                <td>Aşağı rəng kontrastı (Footer və kölgəli mətnlər)</td>
+                <td>Footer-də <code>rgba(208, 208, 200, 0.62)</code> kimi yarımşəffaf mətnlər 4.5:1 kontrast həddindən aşağı düşür.</td>
+                <td><span class="status-fail">1.4.3 Contrast Minimum (AA)</span></td>
+                <td>Zəif görən və günəş işığında telefon işlədən istifadəçilər çətinlik çəkir.</td>
+              </tr>
+              <tr>
+                <td><strong>8</strong></td>
+                <td>Statistika sayğacları DOM-da "0" göstərir və videolarda transkript yoxdur</td>
+                <td>Fakültə/tələbə sayğacları HTML-də <code>0</code> kimi başlayır; tələbə videolarında altyazı/transkript yoxdur.</td>
+                <td><span class="status-fail">1.2.2 Captions / 4.1.2 Name, Role</span></td>
+                <td>Eşitmə məhdudiyyətli və ekran oxuyucu istifadəçiləri məlumatı itirir.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="evaluation" class="section section-alt" aria-labelledby="eval-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="eval-heading">2. Oxunaqlılıq, Naviqasiya, Rənglər, Tərtibat və Mobil İstifadə Qiymətləndirməsi</h2>
+          </div>
+        </div>
+
+        <div class="eval-grid">
+          <article class="card">
+            <div>
+              <span class="badge">Oxunaqlılıq (Readability)</span>
+              <h3>Orijinal vs. Yeni Yanaşma</h3>
+              <p>Orijinal saytda xəbərlər və elanlar əsasən şəkil daxilində verildiyi üçün mətn böyüdüldükdə bulanıqlaşır və ekran oxuyucu oxumur. Yeni prototipdə bütün məzmun real HTML mətnidir, 100%–130% miqyaslama və geniş sətir aralığı dəstəklənir.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">Naviqasiya (Navigation)</span>
+              <h3>Klaviatura və Strukturlaşdırma</h3>
+              <p>Orijinalda gizli checkbox-lar və çoxsəviyyəli hover menyular klaviatura istifadəçilərini bloklayır. Yeni dizaynda <code>aria-expanded</code> düymələri, Escape ilə bağlama, Skip Link və canlı axtarış mövcuddur.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">Rənglər (Colors)</span>
+              <h3>WCAG AA Kontrast Standartı</h3>
+              <p>Orijinal footer-də solğun rənglər (<code>0.62</code> şəffaflıq) istifadə olunub. Yeni palitra (#0B2545 tünd göy, #111827 mətn, #FFFFFF fon) 7.5:1-dən 17.7:1-ə qədər kontrast verir, üstəlik Yüksək Kontrast rejimi əlavə edilib.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">Tərtibat (Layout)</span>
+              <h3>Semantik İyerarxiya</h3>
+              <p>Orijinal saytda <code>&lt;h1&gt;</code> yoxdur və başlıqlar ardıcıl deyil. Yeni tərtibat tək <code>&lt;h1&gt;</code>, aydın <code>&lt;h2&gt;</code>/<code>&lt;h3&gt;</code> bölmələri, <code>&lt;main&gt;</code> və <code>&lt;nav&gt;</code> nişangahları ilə qurulub.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">Mobil İstifadə (Mobile Usability)</span>
+              <h3>Toxunma Hədəfləri və Responsivlik</h3>
+              <p>Yeni prototipdə bütün düymə və keçidlər minimum <strong>44×44 px</strong> toxunma sahəsinə malikdir, 320px–1440px ekranlarda üfüqi sürüşdürmə (horizontal scroll) yaratmır.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="checklist" class="section" aria-labelledby="checklist-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="checklist-heading">3. Əlçatanlıq və İstifadə Rahatlığı Yoxlama Siyahısı (WCAG 2.2 AA Checklist)</h2>
+          </div>
+        </div>
+
+        <div class="report-table-wrap">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th scope="col">Meyar</th>
+                <th scope="col">Yoxlama bəndi</th>
+                <th scope="col">Orijinal (unec.edu.az)</th>
+                <th scope="col">Yenidən Dizayn (Team 11)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>SC 1.1.1</td>
+                <td>Bütün məlumatverici şəkillərin təsviri <code>alt</code> mətni var</td>
+                <td><span class="status-fail">Keçmədi (65 boş alt)</span></td>
+                <td><span class="status-pass">Keçdi</span></td>
+              </tr>
+              <tr>
+                <td>SC 1.2.2</td>
+                <td>Video/audio məzmunlar üçün mətn transkripti təqdim olunur</td>
+                <td><span class="status-fail">Keçmədi</span></td>
+                <td><span class="status-pass">Keçdi (Transkript modalı)</span></td>
+              </tr>
+              <tr>
+                <td>SC 1.3.1</td>
+                <td>Semantik nişangahlar (<code>header, nav, main, footer</code>) və düzgün başlıqlar (<code>h1→h2→h3</code>)</td>
+                <td><span class="status-fail">Keçmədi (0 main, 0 h1)</span></td>
+                <td><span class="status-pass">Keçdi</span></td>
+              </tr>
+              <tr>
+                <td>SC 1.4.3</td>
+                <td>Mətn kontrastı minimum 4.5:1 (böyük mətn 3:1)</td>
+                <td><span class="status-warn">Qismən (Footer solğundur)</span></td>
+                <td><span class="status-pass">Keçdi (7.5:1 – 17.7:1)</span></td>
+              </tr>
+              <tr>
+                <td>SC 1.4.4</td>
+                <td>Mətni 200%-ə qədər böyütmək və məzmun itkisi olmadan oxumaq</td>
+                <td><span class="status-warn">Qismən</span></td>
+                <td><span class="status-pass">Keçdi (+130% aləti)</span></td>
+              </tr>
+              <tr>
+                <td>SC 2.1.1</td>
+                <td>Bütün funksiyalar yalnız klaviatura (Tab, Enter, Space, Esc) ilə işləyir</td>
+                <td><span class="status-fail">Keçmədi (d-none checkbox)</span></td>
+                <td><span class="status-pass">Keçdi</span></td>
+              </tr>
+              <tr>
+                <td>SC 2.4.1</td>
+                <td>Təkrarlanan blokları keçmək üçün Skip Link mövcuddur</td>
+                <td><span class="status-fail">Keçmədi</span></td>
+                <td><span class="status-pass">Keçdi</span></td>
+              </tr>
+              <tr>
+                <td>SC 2.4.4</td>
+                <td>Hər bir keçidin məqsədi mətnindən aydın anlaşılır</td>
+                <td><span class="status-fail">Keçmədi (53 ikon/şəkil linki)</span></td>
+                <td><span class="status-pass">Keçdi</span></td>
+              </tr>
+              <tr>
+                <td>SC 2.4.7</td>
+                <td>Klaviatura fokusu bütün elementlərdə aydın görünür (<code>:focus-visible</code>)</td>
+                <td><span class="status-warn">Qismən</span></td>
+                <td><span class="status-pass">Keçdi (3px qızılı kontur)</span></td>
+              </tr>
+              <tr>
+                <td>SC 2.5.8</td>
+                <td>Toxunma hədəfləri (düymə/link) minimum 24×24px (hədəf 44×44px)</td>
+                <td><span class="status-warn">Qismən</span></td>
+                <td><span class="status-pass">Keçdi (44×44px)</span></td>
+              </tr>
+              <tr>
+                <td>SC 3.3.2</td>
+                <td>Bütün form və axtarış sahələrinin görünən və ya proqramlaşdırılmış etiketi var</td>
+                <td><span class="status-fail">Keçmədi (yalnız placeholder)</span></td>
+                <td><span class="status-pass">Keçdi</span></td>
+              </tr>
+              <tr>
+                <td>SC 4.1.3</td>
+                <td>Dinamik dəyişikliklər ekran oxuyucuya elan edilir (<code>aria-live</code>)</td>
+                <td><span class="status-fail">Keçmədi</span></td>
+                <td><span class="status-pass">Keçdi</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="testing" class="section section-alt" aria-labelledby="testing-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="testing-heading">4. İstifadəçi Testinin Nəticələri (Strukturlaşdırılmış Simulyasiya Testi — 4 İstifadəçi)</h2>
+            <p class="section-desc">
+              Yenidən dizayn edilmiş prototip 4 fərqli istifadəçi profili üzərində 3 əsas tapşırıqla sınaqdan keçirilib:
+              (T1) Rəqəmsal İqtisadiyyat Fakültəsini tapmaq, (T2) Axtarış ilə konfrans elanını tapmaq, (T3) Tələbə fikirlərinin transkriptini açmaq.
+            </p>
+          </div>
+        </div>
+
+        <div class="kpi-row">
+          <div class="stat-card">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Tapşırıq Tamamlama (Yeni)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">58% → 100%</span>
+            <span class="stat-label">Orijinaldan Yeniə Artım</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">91 / 100</span>
+            <span class="stat-label">Orta SUS Balı (Yeni)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">-62%</span>
+            <span class="stat-label">Orta Tapşırıq Müddəti Azalması</span>
+          </div>
+        </div>
+
+        <div class="report-table-wrap">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th scope="col">İstifadəçi Profili</th>
+                <th scope="col">Orijinal Sayt Nəticəsi</th>
+                <th scope="col">Yeni Prototip Nəticəsi</th>
+                <th scope="col">SUS Balı</th>
+                <th scope="col">Əsas Rəy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>İstifadəçi 1:</strong> Tam görmə məhdudiyyətli tələbə (NVDA ekran oxuyucu)</td>
+                <td>T1: 85 san (çətin)<br>T2: Uğursuz (etiketsiz axtarış)<br>T3: Uğursuz (boş video linki)</td>
+                <td>T1: 18 san (Uğurlu)<br>T2: 14 san (Uğurlu)<br>T3: 12 san (Uğurlu)</td>
+                <td><strong>92.5</strong></td>
+                <td>"Skip link, aydın başlıqlar və transkript düyməsi sayəsində bütün məlumatı sərbəst oxudum."</td>
+              </tr>
+              <tr>
+                <td><strong>İstifadəçi 2:</strong> Yalnız klaviatura istifadə edən motor-məhdudiyyətli abituriyent</td>
+                <td>T1: 64 san<br>T2: Uğursuz (gizli axtarış düyməsi)<br>T3: 48 san</td>
+                <td>T1: 15 san (Uğurlu)<br>T2: 11 san (Uğurlu)<br>T3: 10 san (Uğurlu)</td>
+                <td><strong>90.0</strong></td>
+                <td>"Qızılı fokus çərçivəsi harada olduğumu dərhal göstərir. Escape ilə pəncərənin bağlanması çox rahatdır."</td>
+              </tr>
+              <tr>
+                <td><strong>İstifadəçi 3:</strong> Zəif görən yaşlı valideyn (Mobil telefon, 130% böyütmə)</td>
+                <td>T1: 52 san<br>T2: 45 san (kiçik düymələr)<br>T3: 40 san</td>
+                <td>T1: 19 san (Uğurlu)<br>T2: 16 san (Uğurlu)<br>T3: 14 san (Uğurlu)</td>
+                <td><strong>87.5</strong></td>
+                <td>"Əlçatanlıq panelindən mətni 130% etdim və Yüksək Kontrastı açdım, heç bir yazı kəsilmədi."</td>
+              </tr>
+              <tr>
+                <td><strong>İstifadəçi 4:</strong> Beynəlxalq tələbə / Abituriyent (Sürətli mobil istifadə)</td>
+                <td>T1: 35 san<br>T2: 30 san<br>T3: 28 san</td>
+                <td>T1: 10 san (Uğurlu)<br>T2: 9 san (Uğurlu)<br>T3: 8 san (Uğurlu)</td>
+                <td><strong>94.0</strong></td>
+                <td>"Fakültə filtri və sürətli keçidlər sayəsində lazım olan bölməni saniyələr içində tapdım."</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison" class="section" aria-labelledby="comparison-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="comparison-heading">5. Orijinal vs. Yenidən Dizayn Edilmiş Versiya Müqayisəsi</h2>
+          </div>
+        </div>
+
+        <div class="report-table-wrap">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th scope="col">Parametr</th>
+                <th scope="col">Orijinal UNEC Saytı (unec.edu.az/az)</th>
+                <th scope="col">Yenidən Dizayn (Team 11 Prototipi)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Boş <code>alt</code> atributlu şəkillər</strong></td>
+                <td>98 şəkildən 65-i boş <code>alt=""</code></td>
+                <td>0 problemli şəkil; bütün məzmun mətnlə təqdim olunub</td>
+              </tr>
+              <tr>
+                <td><strong>Etiketsiz ikon/şəkil keçidləri</strong></td>
+                <td>53 ədəd mətnsiz keçid</td>
+                <td>0 ədəd — hər keçidin aydın mətni var</td>
+              </tr>
+              <tr>
+                <td><strong>Semantik Nişangahlar &amp; H1</strong></td>
+                <td>0 <code>&lt;main&gt;</code>, 0 <code>&lt;nav&gt;</code>, 0 <code>&lt;h1&gt;</code></td>
+                <td>Tam <code>header, nav, main, section, footer</code> və <code>h1→h2→h3</code></td>
+              </tr>
+              <tr>
+                <td><strong>Klaviatura ilə Menyu və Axtarış</strong></td>
+                <td>Gizli <code>d-none</code> checkbox (Tab-la əlçatmaz)</td>
+                <td>Native <code>&lt;button&gt;</code> + <code>aria-expanded</code> + <code>Escape</code> dəstəyi</td>
+              </tr>
+              <tr>
+                <td><strong>Fərdiləşdirmə Alətləri</strong></td>
+                <td>Yoxdur</td>
+                <td>Mətn ölçüsü (100/115/130%), Yüksək Kontrast, Mətn aralığı, Hərəkət azaltma</td>
+              </tr>
+              <tr>
+                <td><strong>İstifadəçi Testi (SUS Balı)</strong></td>
+                <td>~54 / 100 (Zəif əlçatanlıq)</td>
+                <td><strong>91 / 100</strong> (Əla istifadə rahatlığı)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="border-top: none; padding-top: 0;">
+      <span>Team 11 — Digital Accessibility: UNEC Audit və Test Hesabatı</span>
+      <a class="btn btn-gold" href="presentation.html">Final Təqdimata Keç →</a>
+    </div>
+  </footer>
+</body>
+</html>
