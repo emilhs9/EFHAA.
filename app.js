@@ -530,22 +530,22 @@
       id: 'p1',
       wcag: 'WCAG 1.1.1 Non-text Content (Level A)',
       title: {
-        en: '65 of 98 Images Had Empty Alt Text',
-        az: '98 Şəkildən 65-də Alternativ Mətn (alt="") Boş İdi',
-        ru: 'У 65 из 98 изображений был пустой атрибут alt=""',
-        tr: '98 Görselin 65’inde Alternatif Metin (alt="") Boştu'
+        en: '65 of 98 Images Had No Text Description',
+        az: '98 Şəkildən 65-də Açıqlama Mətni Yox İdi',
+        ru: 'У 65 из 98 изображений не было текстового описания',
+        tr: '98 Görselin 65’inde Açıklama Metni Yoktu'
       },
       before: {
-        en: 'News cards, announcements, slider banners, and partner logos on unec.edu.az/az used empty alt="" attributes, leaving screen readers completely blind to visual content.',
-        az: 'unec.edu.az/az saytındakı xəbərlər, elanlar, slayd bannerləri və tərəfdaş loqoları boş alt="" ilə verildiyi üçün ekran oxuyucular məzmunu oxuya bilmirdi.',
-        ru: 'Карточки новостей, объявления и логотипы партнёров имели пустой alt="", из-за чего скринридеры не озвучивали контент.',
-        tr: 'Haber kartları, duyurular ve ortak logolarında boş alt="" kullanıldığı için ekran okuyucular içeriği okuyamıyordu.'
+        en: 'News cards, announcements, slider banners, and partner logos on unec.edu.az/az lacked descriptive text, leaving screen readers unable to explain what the images showed.',
+        az: 'unec.edu.az/az saytındakı xəbərlər, elanlar, slayd şəkilləri və tərəfdaş loqoları üçün izahlı mətn yazılmadığına görə görmə məhdudiyyətli istifadəçilərin ekran oxuyucu proqramları şəkillərin nə olduğunu səsləndirə bilmirdi.',
+        ru: 'Карточки новостей, объявления и логотипы партнёров не имели описания, из-за чего программы чтения с экрана не могли озвучить, что изображено на картинках.',
+        tr: 'Haber kartları, duyurular ve ortak logolarında açıklayıcı metin bulunmadığı için ekran okuyucular görsellerin ne anlattığını seslendiremiyordu.'
       },
       after: {
-        en: 'Every logo, image, and card has descriptive alt text and real HTML text headings, making 100% of news and partner links readable.',
-        az: 'Hər bir loqo və şəkil təsviri alt mətni ilə təmin edilib, xəbər və elanlar isə real HTML mətni kimi təqdim olunur.',
-        ru: 'Все логотипы и изображения снабжены описательным alt-текстом, а новости представлены полноценным HTML-текстом.',
-        tr: 'Tüm logolar ve görseller açıklayıcı alt metinlere ve gerçek HTML metin başlıklarına kavuşturuldu.'
+        en: 'Every logo and image now has a clear text description, and news and announcement titles are presented as readable text.',
+        az: 'Hər bir loqo və şəkil üçün aydın təsvir əlavə edilib, xəbər və elan başlıqları isə oxunaqlı mətn şəklində təqdim olunub.',
+        ru: 'Для каждого логотипа и изображения добавлено понятное описание, а новости и объявления оформлены в виде обычного читаемого текста.',
+        tr: 'Tüm logolar ve görseller için açıklayıcı metinler eklendi; haber ve duyurular okunabilir metin olarak sunuldu.'
       }
     },
     {
@@ -553,109 +553,109 @@
       wcag: 'WCAG 2.4.4 Link Purpose (Level A)',
       title: {
         en: '53 Links Contained Only Icons or Images',
-        az: '53 Keçid Yalnız İkon və ya Şəkildən İbarət İdi',
-        ru: '53 ссылки содержали только иконки или изображения',
+        az: '53 Keçiddə Yalnız İkon və ya Şəkil Var İdi',
+        ru: '53 ссылки состояли только из иконок или картинок',
         tr: '53 Bağlantı Yalnızca İkon veya Görsel İçeriyordu'
       },
       before: {
-        en: '53 <a> elements wrapped only an <img> or icon without visible text or aria-label, causing screen readers to announce raw URLs.',
-        az: '53 ədəd <a> teqi daxilində görünən mətn və ya aria-label olmadığı üçün ekran oxuyucular onları xam URL kimi səsləndirirdi.',
-        ru: '53 ссылки не имели видимого текста или aria-label, и программы чтения с экрана зачитывали их как сырые URL.',
-        tr: '53 bağlantıda görünür metin veya aria-label olmadığı için ekran okuyucular ham URL okuyordu.'
+        en: '53 links had no visible or spoken label, causing screen readers to read out raw web addresses instead of explaining where the link goes.',
+        az: 'Saytdakı 53 keçid (link) üzərində heç bir yazı olmadığı üçün ekran oxuyucu proqramlar istifadəçiyə hara gedəcəyini deyil, sadəcə uzun veb ünvanı oxuyurdu.',
+        ru: 'У 53 ссылок не было текстового названия, поэтому программы чтения с экрана зачитывали длинные веб-адреса вместо понятного назначения.',
+        tr: '53 bağlantıda açıklayıcı yazı olmadığı için ekran okuyucular bağlantının nereye gittiğini söylemek yerine uzun web adresini okuyordu.'
       },
       after: {
-        en: 'Every navigation, partner, and article link carries clear, unique, descriptive link text.',
-        az: 'Bütün naviqasiya, tərəfdaş və xəbər keçidləri aydın və mənalı mətn etiketi ilə təmin edilib.',
-        ru: 'Каждая ссылка навигации, партнёров и новостей имеет понятный описательный текст.',
-        tr: 'Her gezinme, ortak ve haber bağlantısı açık ve anlamlı metin etiketine sahiptir.'
+        en: 'Every navigation, partner, and article link now has a clear, meaningful label explaining its destination.',
+        az: 'Bütün menyu, tərəfdaş və xəbər keçidlərinə istifadəçinin hara yönləndiriləcəyini aydın bildirən mətnlər əlavə edilib.',
+        ru: 'Каждая ссылка в меню, блоке партнёров и новостях получила понятное текстовое название.',
+        tr: 'Tüm menü, ortak ve haber bağlantılarına kullanıcının nereye gideceğini açıkça belirten anlamlı metinler eklendi.'
       }
     },
     {
       id: 'p3',
       wcag: 'WCAG 2.1.1 Keyboard Access (Level A)',
       title: {
-        en: 'Hidden Checkbox Hacks Blocked Keyboard Users',
-        az: 'Gizli Checkbox-lar Klaviatura İstifadəçilərini Bloklayırdı',
-        ru: 'Скрытые чекбоксы блокировали доступ с клавиатуры',
-        tr: 'Gizli Checkbox’lar Klavye Kullanıcılarını Engelliyordu'
+        en: 'Keyboard Users Could Not Open Menu or Search',
+        az: 'Klaviatura İstifadəçiləri Menyu və Axtarışı Aça Bilmirdi',
+        ru: 'Пользователи клавиатуры не могли открыть меню и поиск',
+        tr: 'Klavye Kullanıcıları Menü ve Aramayı Açamıyordu'
       },
       before: {
-        en: 'Mobile menu (#menu_toggle) and search (#search__toggle) used display:none checkboxes, making them completely unreachable via the Tab key.',
-        az: 'Mobil menyu və axtarış düymələri display:none (d-none) olan checkbox üzərindən qurulduğu üçün Tab düyməsi ilə açılmırdı.',
-        ru: 'Мобильное меню и поиск работали через скрытые чекбоксы (d-none) и были недоступны с клавиатуры.',
-        tr: 'Mobil menü ve arama display:none checkbox ile yapıldığı için Tab tuşuyla erişilemiyordu.'
+        en: 'Mobile menu and search controls were built with hidden toggles, making them completely unreachable using only the Tab key.',
+        az: 'Mobil menyu və axtarış düymələri gizli mexanizmlərlə qurulduğu üçün siçansız (yalnız klaviatura ilə) istifadə edənlər Tab düyməsi ilə onları aça bilmirdi.',
+        ru: 'Мобильное меню и поиск работали через скрытые переключатели, поэтому их нельзя было открыть с помощью клавиши Tab.',
+        tr: 'Mobil menü ve arama butonları gizli mekanizmalarla yapıldığı için yalnızca klavye kullananlar Tab tuşuyla bunlara ulaşamıyordu.'
       },
       after: {
-        en: 'Native <button> controls with aria-expanded, Escape-key closing, and visible 3px gold focus rings work seamlessly with keyboard navigation.',
-        az: 'aria-expanded atributlu native <button> düymələri, Escape ilə bağlama və görünən 3px fokus çərçivəsi əlavə edildi.',
-        ru: 'Нативные кнопки <button> с aria-expanded, закрытием по Escape и чёткой рамкой фокуса работают с клавиатуры.',
-        tr: 'aria-expanded özellikli native <button> kontrolleri, Escape ile kapatma ve belirgin odak halkası eklendi.'
+        en: 'Controls now work seamlessly with a keyboard: users can navigate with Tab, close with Escape, and see a clear focus outline.',
+        az: 'Düymələr tam klaviatura dəstəyi ilə yenidən qurulub: Tab ilə seçmək, Escape ilə bağlamaq və aktiv elementin üzərində aydın çərçivə görmək mümkündür.',
+        ru: 'Все кнопки полностью поддерживают управление с клавиатуры: переход по Tab, закрытие по Escape и чёткая рамка выделения.',
+        tr: 'Kontroller klavyeyle tam uyumlu hale getirildi: Tab ile gezinme, Escape ile kapatma ve belirgin odak çerçevesi eklendi.'
       }
     },
     {
       id: 'p4',
       wcag: 'WCAG 2.4.1 Bypass Blocks (Level A)',
       title: {
-        en: 'Zero <main>, Zero <nav>, and No Skip Link',
-        az: '0 <main>, 0 <nav> və "Əsas Məzmuna Keç" Keçidi Yox İdi',
-        ru: 'Отсутствовали <main>, <nav> и ссылка пропуска',
-        tr: '<main>, <nav> ve "İçeriğe Atla" Bağlantısı Yoktu'
+        en: 'Missing Page Sections and Skip-to-Content Button',
+        az: 'Səhifə Bölmələri və "Əsas Məzmuna Keç" Düyməsi Yox İdi',
+        ru: 'Отсутствовали разделы страницы и кнопка быстрого перехода',
+        tr: 'Sayfa Bölümleri ve "İçeriğe Atla" Düğmesi Yoktu'
       },
       before: {
-        en: 'The original DOM had 0 <main> landmarks, 0 <nav> landmarks, and no skip-to-content link, forcing keyboard users through dozens of header links.',
-        az: 'Orijinal saytda <main> və <nav> nişangahları ümumiyyətlə yox idi və klaviatura istifadəçiləri hər səhifədə bütün menyunu keçməli olurdu.',
-        ru: 'В исходном DOM не было ориентиров <main> и <nav>, а также ссылки пропуска повторяющихся блоков.',
-        tr: 'Orijinal sitede <main> ve <nav> yer işaretleri ile içeriğe atlama bağlantısı bulunmuyordu.'
+        en: 'The original site did not separate navigation and main content areas, forcing keyboard users to step through dozens of menu links on every page.',
+        az: 'Orijinal saytda menyu və əsas məzmun bölmələri aydın ayrılmamışdı, buna görə klaviatura istifadəçiləri hər səhifədə bütün menyunu tək-tək keçməli olurdu.',
+        ru: 'На исходном сайте не были выделены области меню и основного текста, из-за чего пользователям клавиатуры приходилось каждый раз проходить все ссылки шапки.',
+        tr: 'Orijinal sitede menü ve ana içerik alanları ayrılmadığı için klavye kullanıcıları her sayfada tüm üst menü bağlantılarını tek tek geçmek zorunda kalıyordu.'
       },
       after: {
-        en: 'Full semantic HTML5 landmarks (<header>, <nav>, <main>, <footer>) and a keyboard-focusable Skip Link jump straight to content.',
-        az: 'Tam semantik HTML5 nişangahları və fokuslananda görünən Skip Link istifadəçini birbaşa əsas məzmuna aparır.',
-        ru: 'Добавлены семантические ориентиры HTML5 и кнопка быстрого перехода к основному содержанию.',
-        tr: 'Tam semantik HTML5 yer işaretleri ve odaklanabilir İçeriğe Atla bağlantısı eklendi.'
+        en: 'All page regions (header, navigation, main content, footer) are clearly structured, with a Skip-to-Content button for quick access.',
+        az: 'Səhifənin bütün əsas hissələri (başlıq, menyu, əsas məzmun, alt hissə) aydın ayrılıb və birbaşa əsas məzmuna keçid düyməsi əlavə edilib.',
+        ru: 'Основные части страницы (шапка, меню, основной контент, подвал) чётко разделены, добавлена кнопка быстрого перехода к содержанию.',
+        tr: 'Sayfanın tüm ana bölümleri (üst alan, menü, ana içerik, alt alan) netleştirildi ve doğrudan içeriğe atlama düğmesi eklendi.'
       }
     },
     {
       id: 'p5',
       wcag: 'WCAG 1.3.1 Info & Relationships (Level A)',
       title: {
-        en: 'Broken Heading Hierarchy (0 <h1> Elements)',
-        az: 'Pozulmuş Başlıq İyerarxiyası (0 ədəd <h1>)',
-        ru: 'Нарушенная иерархия заголовков (0 тегов <h1>)',
-        tr: 'Bozuk Başlık Hiyerarşisi (0 adet <h1>)'
+        en: 'Broken Heading Order (No Main Heading)',
+        az: 'Pozulmuş Başlıq Ardıcıllığı (Əsas Başlıq Yox İdi)',
+        ru: 'Нарушенный порядок заголовков (не было главного заголовка)',
+        tr: 'Bozuk Başlık Sıralaması (Ana Başlık Yoktu)'
       },
       before: {
-        en: 'The page had 0 <h1> tags, empty <h2> tags, and jumped from <h2> directly to <h4> and <h6>, breaking screen reader outline navigation.',
-        az: 'Səhifədə <h1> teqi yox idi, boş <h2> teqləri var idi və <h2>-dən birbaşa <h4> və <h6>-ya atlanırdı.',
-        ru: 'На странице не было <h1>, встречались пустые <h2>, а уровни перескакивали с <h2> на <h4> и <h6>.',
-        tr: 'Sayfada <h1> yoktu, boş <h2> etiketleri vardı ve <h2>’den doğrudan <h4> ve <h6>’ya atlanıyordu.'
+        en: 'The page had no main heading, contained empty headings, and skipped heading levels, making it hard for screen readers to follow the page structure.',
+        az: 'Səhifədə əsas başlıq yox idi, bəzi başlıqlar boş qalmışdı və səviyyələr arasında kəskin atlamalar var idi — bu da ekran oxuyucuların səhifə strukturunu anlamasını pozurdu.',
+        ru: 'На странице отсутствовал главный заголовок, встречались пустые заголовки и пропуски уровней, что мешало ориентации по структуре.',
+        tr: 'Sayfada ana başlık yoktu, boş başlıklar vardı ve başlık seviyeleri atlanıyordu; bu da ekran okuyucuların sayfa yapısını anlamasını zorlaştırıyordu.'
       },
       after: {
-        en: 'One clear <h1> in the hero followed by sequential <h2> section headings and <h3> card titles.',
-        az: 'Hero bölməsində tək <h1>, ardınca ardıcıl <h2> bölmə başlıqları və <h3> kart başlıqları qurulub.',
-        ru: 'Чёткая структура: один <h1> в главном блоке, далее последовательные <h2> и <h3>.',
-        tr: 'Hero bölümünde tek <h1>, ardından sıralı <h2> bölüm başlıkları ve <h3> kart başlıkları oluşturuldu.'
+        en: 'One clear main heading at the top is followed by properly ordered section and card headings throughout the page.',
+        az: 'Səhifənin girişində tək əsas başlıq, ardınca isə bölmələr və kartlar üçün düzgün, ardıcıl başlıq sırası qurulub.',
+        ru: 'В начале страницы задан единый главный заголовок, а далее выстроена последовательная иерархия заголовков разделов и карточек.',
+        tr: 'Sayfa girişinde tek bir ana başlık, ardından bölümler ve kartlar için düzenli ve sıralı başlık yapısı oluşturuldu.'
       }
     },
     {
       id: 'p6',
       wcag: 'WCAG 3.3.2 Labels or Instructions (Level A)',
       title: {
-        en: 'Unlabeled Search Inputs',
-        az: 'Etiketsiz (<label>-siz) Axtarış Sahələri',
-        ru: 'Поля поиска без текстовых меток (<label>)',
-        tr: 'Etiketsiz (<label> olmadan) Arama Alanları'
+        en: 'Unlabeled Search Fields',
+        az: 'Aydın Etiketi Olmayan Axtarış Sahələri',
+        ru: 'Поля поиска без понятных подписей',
+        tr: 'Etiketsiz Arama Alanları'
       },
       before: {
-        en: 'Search fields relied solely on placeholder="axtar" without <label> or aria-label, so assistive tools could not identify the input.',
-        az: 'Axtarış sahələrində yalnız placeholder="axtar" istifadə olunurdu, <label> və ya aria-label yox idi.',
-        ru: 'Поля поиска использовали только placeholder="axtar" без <label> или aria-label.',
-        tr: 'Arama alanları yalnızca placeholder="axtar" kullanıyordu; <label> veya aria-label yoktu.'
+        en: 'Search inputs only showed temporary hint text without a proper label, so assistive tools could not clearly identify the field.',
+        az: 'Axtarış xanalarının içində yalnız solğun "axtar" yazısı var idi, lakin köməkçi proqramlar üçün rəsmi ad etiketi verilməmişdi.',
+        ru: 'Поля поиска содержали только текст-подсказку без привязанной подписи, поэтому вспомогательные программы не могли определить их назначение.',
+        tr: 'Arama kutularında yalnızca geçici ipucu yazısı vardı, yardımcı araçların tanıyacağı resmi bir etiket bulunmuyordu.'
       },
       after: {
-        en: 'Properly associated <label for="site-search-input"> plus live aria-live="polite" search result announcements.',
-        az: 'Düzgün bağlanmış <label> etiketi və nəticələri səsləndirən aria-live="polite" elan mexanizmi əlavə edilib.',
-        ru: 'Добавлен связанный <label> и динамическое объявление результатов через aria-live="polite".',
-        tr: 'Doğru ilişkilendirilmiş <label> ve canlı aria-live="polite" sonuç duyurusu eklendi.'
+        en: 'Search fields now have properly linked labels and automatically announce search result counts to assistive technologies.',
+        az: 'Axtarış sahəsinə düzgün ad etiketi bağlanıb və axtarış zamanı tapılan nəticələrin sayı istifadəçiyə avtomatik səsləndirilir.',
+        ru: 'К полям поиска привязаны корректные подписи, а количество найденных результатов озвучивается автоматически.',
+        tr: 'Arama alanlarına doğru etiketler bağlandı ve arama sonuçlarının sayısı kullanıcıya otomatik olarak duyuruluyor.'
       }
     },
     {
@@ -663,43 +663,43 @@
       wcag: 'WCAG 1.4.3 Contrast Minimum (Level AA)',
       title: {
         en: 'Low-Contrast Footer & No Personalization Tools',
-        az: 'Aşağı Kontrastlı Footer və Fərdiləşdirmə Alətinin Olmaması',
-        ru: 'Низкий контраст в футере и отсутствие настроек',
-        tr: 'Düşük Kontrastlı Footer ve Kişiselleştirme Eksikliği'
+        az: 'Aşağı Kontrastlı Alt Hissə və Fərdiləşdirmə Alətinin Olmaması',
+        ru: 'Низкий контраст внизу страницы и отсутствие настроек',
+        tr: 'Düşük Kontrastlı Alt Alan ve Kişiselleştirme Eksikliği'
       },
       before: {
-        en: 'Footer text used translucent rgba(208, 208, 200, 0.62), falling below the 4.5:1 contrast ratio, with no font-size or contrast controls.',
-        az: 'Footer-də 0.62 şəffaflıqlı solğun rənglər 4.5:1 kontrast həddindən aşağı düşürdü, mətn böyütmə aləti yox idi.',
-        ru: 'Полупрозрачный текст футера не дотягивал до нормы 4.5:1, а инструменты настройки отсутствовали.',
-        tr: 'Footer metinleri 4.5:1 kontrast oranının altında kalıyordu ve metin/kontrast ayarları yoktu.'
+        en: 'Footer text used faint colors below the 4.5:1 readability standard, and users had no way to adjust text size or contrast.',
+        az: 'Saytın alt hissəsindəki yazılar çox solğun rəngdə olduğu üçün oxumaq çətin idi (tələb olunan 4.5:1 kontrast həddindən aşağı) və mətni böyütmək üçün alət yox idi.',
+        ru: 'Текст в нижней части сайта был слишком бледным и не соответствовал стандарту контрастности 4.5:1, а настроек шрифта и контраста не было.',
+        tr: 'Sayfanın alt kısmındaki yazılar 4.5:1 okunabilirlik sınırının altında soluk renklerdeydi ve yazı boyutunu büyütme aracı yoktu.'
       },
       after: {
-        en: '7.5:1–17.7:1 contrast across the whole site, plus an interactive Accessibility Toolbar (100–130% text, High Contrast, Wide Spacing, Reduce Motion).',
-        az: 'Bütün saytda 7.5:1–17.7:1 kontrast nisbəti və canlı Əlçatanlıq Paneli (100–130% mətn, Yüksək Kontrast, Geniş Aralıq, Hərəkət Azaltma).',
-        ru: 'Контраст 7.5:1–17.7:1 и встроенная панель доступности (масштаб текста, высокий контраст, интервалы).',
-        tr: 'Tüm sitede 7.5:1–17.7:1 kontrast ve dahili Erişilebilirlik Araç Çubuğu eklendi.'
+        en: 'High readability (7.5:1–17.7:1 contrast) across the entire site, plus a live Accessibility Toolbar (text scaling, high contrast, wide spacing, reduce motion).',
+        az: 'Bütün saytda yüksək oxunaqlıq (7.5:1–17.7:1 kontrast) təmin edilib və canlı Əlçatanlıq Paneli (mətn böyütmə, yüksək kontrast, geniş aralıq, hərəkəti azaltma) əlavə olunub.',
+        ru: 'Обеспечен высокий контраст (7.5:1–17.7:1) по всему сайту и добавлена панель доступности (масштаб текста, высокий контраст, интервалы, снижение анимации).',
+        tr: 'Tüm sitede yüksek okunabilirlik (7.5:1–17.7:1 kontrast) sağlandı ve canlı Erişilebilirlik Paneli (metin büyütme, yüksek kontrast, geniş aralık, hareket azaltma) eklendi.'
       }
     },
     {
       id: 'p8',
       wcag: 'WCAG 1.2.2 Captions & 4.1.2 Name/Role',
       title: {
-        en: 'Stat Counters Stuck at "0" & Uncaptioned Videos',
-        az: 'DOM-da "0" Göstərən Sayğaclar və Transkriptsiz Videolar',
-        ru: 'Счётчики «0» в DOM и видео без транскриптов',
-        tr: 'DOM’da "0" Gösteren Sayaçlar ve Dökümsüz Videolar'
+        en: 'Counters Reading "0" & Videos Without Transcripts',
+        az: 'İlk Açılışda "0" Görünən Sayğaclar və Mətni Olmayan Videolar',
+        ru: 'Счётчики со значением «0» и видео без текста',
+        tr: 'Başlangıçta "0" Okunan Sayaçlar ve Metinsiz Videolar'
       },
       before: {
-        en: 'Key statistics rendered as <h2>0</h2> in HTML before JS ran, and student opinion videos had raw .mp4 links with no captions or transcripts.',
-        az: 'Fakültə və tələbə sayı HTML-də <h2>0</h2> kimi yazılırdı, tələbə videolarında isə heç bir transkript yox idi.',
-        ru: 'Статистика в HTML начиналась с <h2>0</h2>, а у видео студентов отсутствовали текстовые расшифровки.',
-        tr: 'İstatistikler HTML’de <h2>0</h2> olarak başlıyordu ve öğrenci videolarında metin dökümü yoktu.'
+        en: 'Key statistics were read as "0" by screen readers before animation finished, and student opinion videos had no captions or written transcripts.',
+        az: 'Fakültə və tələbə sayı kimi vacib göstəricilər ekran oxuyuculara "0" kimi oxunurdu, tələbə videolarının isə yazılı mətni (transkripti) yox idi.',
+        ru: 'Ключевые показатели считывались программами чтения с экрана как «0», а у видеороликов студентов не было текстовой расшифровки.',
+        tr: 'Fakülte ve öğrenci sayısı gibi önemli veriler ekran okuyuculara "0" olarak aktarılıyor, öğrenci videolarının ise yazılı dökümü bulunmuyordu.'
       },
       after: {
-        en: 'Accessible aria-label values on animated counters and full Video Transcripts in a keyboard-trapped modal for all 4 UNEC student videos.',
-        az: 'Animasiyalı sayğaclarda tam aria-label dəyərləri və bütün 4 UNEC tələbə videosu üçün klaviatura-dostu transkript modalı yaradılıb.',
-        ru: 'Анимированные счётчики имеют точный aria-label, а к каждому видео UNEC добавлен текстовый транскрипт.',
-        tr: 'Animasyonlu sayaçlara tam aria-label ve tüm 4 UNEC öğrenci videosu için döküm penceresi eklendi.'
+        en: 'Animated counters announce the exact final numbers, and all 4 UNEC student videos include full written transcripts.',
+        az: 'Bütün statistika sayğacları ekran oxuyucular üçün düzgün rəqəmləri səsləndirir və 4 UNEC tələbə videosunun hər biri üçün tam yazılı transkript pəncərəsi əlavə edilib.',
+        ru: 'Счётчики озвучивают точные итоговые цифры, а ко всем 4 видео студентов UNEC добавлены полные текстовые транскрипты.',
+        tr: 'Sayaçlar ekran okuyuculara doğru sayıları iletiyor ve tüm 4 UNEC öğrenci videosu için tam yazılı döküm penceresi eklendi.'
       }
     }
   ];
