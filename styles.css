@@ -1,37 +1,37 @@
 /*
-  UNEC Esas Stillər - Rəng palitrası WCAG 2.2 AA standartına görə seçilib.
-  Qeyd: rəngləri dəyişəndə kontrast nisbətini (min 4.5:1) yoxlamağı yaddan çıxarma.
+  UNEC Esas Stiller - Ag, Qara, Yasil ve Kosmik Mavi palitrasi (WCAG 2.2 AA).
+  Qeyd: rengleri deyisende kontrast nisbetini (min 4.5:1) yoxlamagi yaddan cixarma.
 */
 
 :root {
   --bg-page: #ffffff;
   --bg-surface: #f8fafc;
-  --bg-surface-alt: #f1f5f9;
-  --bg-navy: #0b2545;
-  --bg-navy-deep: #071930;
-  --bg-crimson: #8b1e2f;
-  --bg-crimson-dark: #6f1624;
+  --bg-surface-alt: #eef4fb;
+  --bg-navy: #0b1d45;
+  --bg-navy-deep: #060f24;
+  --bg-crimson: #0f766e;
+  --bg-crimson-dark: #115e59;
 
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
-  --text-muted: #475569;
+  --text-primary: #09090b;
+  --text-secondary: #27272a;
+  --text-muted: #4b5563;
   --text-on-dark: #ffffff;
   --text-on-dark-muted: #cbd5e1;
 
-  --accent-primary: #0b2545;
-  --accent-primary-hover: #133a6b;
-  --accent-crimson: #8b1e2f;
-  --accent-gold: #d4a329;
-  --accent-gold-hover: #b88b1d;
+  --accent-primary: #0f2a5c;
+  --accent-primary-hover: #1d4ed8;
+  --accent-crimson: #15803d;
+  --accent-gold: #10b981;
+  --accent-gold-hover: #059669;
 
   --border-color: #e2e8f0;
   --border-strong: #64748b;
 
-  --focus-ring: #d97706;
+  --focus-ring: #10b981;
   --focus-offset: 2px;
 
-  --font-serif: Georgia, 'Times New Roman', serif;
-  --font-sans: 'Inter', 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --text-scale: 1;
   --line-height-base: 1.6;
   --letter-spacing-base: 0em;
@@ -43,25 +43,25 @@
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
-  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
-  --shadow-md: 0 8px 20px rgba(15, 23, 42, 0.09);
-  --shadow-lg: 0 14px 32px rgba(15, 23, 42, 0.14);
+  --shadow-sm: 0 1px 3px rgba(9, 9, 11, 0.06);
+  --shadow-md: 0 8px 20px rgba(11, 29, 69, 0.1);
+  --shadow-lg: 0 14px 32px rgba(6, 15, 36, 0.16);
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --container-max: 1200px;
 }
 
-/* Qara (Dark) tema tokenləri - localStorage ilə yadda qalır */
+/* Qara (Dark) tema - Qara fon, Kosmik Mavi ve Yasil vurgular */
 html.theme-dark {
   --bg-page: #09090b;
   --bg-surface: #111114;
-  --bg-surface-alt: #18181d;
-  --bg-navy: #0f172a;
-  --bg-navy-deep: #050507;
-  --bg-crimson: #9f1239;
-  --bg-crimson-dark: #881337;
+  --bg-surface-alt: #161b26;
+  --bg-navy: #0b1d45;
+  --bg-navy-deep: #050811;
+  --bg-crimson: #15803d;
+  --bg-crimson-dark: #166534;
 
-  --text-primary: #f8fafc;
+  --text-primary: #ffffff;
   --text-secondary: #e2e8f0;
   --text-muted: #a1a1aa;
   --text-on-dark: #ffffff;
@@ -69,9 +69,9 @@ html.theme-dark {
 
   --accent-primary: #60a5fa;
   --accent-primary-hover: #93c5fd;
-  --accent-crimson: #fb7185;
-  --accent-gold: #d4a329;
-  --accent-gold-hover: #e5b73b;
+  --accent-crimson: #34d399;
+  --accent-gold: #34d399;
+  --accent-gold-hover: #10b981;
 
   --border-color: #27272a;
   --border-strong: #52525b;
@@ -174,7 +174,9 @@ html.a11y-reduced-motion *::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
@@ -182,13 +184,22 @@ html.a11y-reduced-motion *::after {
   }
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 html {
   font-size: calc(16px * var(--text-scale));
   scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 body {
@@ -201,10 +212,17 @@ body {
   background-color: var(--bg-page);
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
-  transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  transition:
+    background-color 0.25s var(--ease-out),
+    color 0.25s var(--ease-out);
 }
 
-img, svg, canvas, video {
+img,
+svg,
+canvas,
+video {
   max-width: 100%;
 }
 
@@ -236,8 +254,12 @@ img, svg, canvas, video {
 }
 
 @keyframes modalBackdropIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes modalDialogIn {
@@ -254,7 +276,9 @@ img, svg, canvas, video {
 .reveal {
   opacity: 0;
   transform: translateY(18px);
-  transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out);
+  transition:
+    opacity 0.55s var(--ease-out),
+    transform 0.55s var(--ease-out);
 }
 
 .reveal.is-visible {
@@ -341,7 +365,9 @@ img, svg, canvas, video {
   font-weight: 600;
   font-size: 0.82rem;
   border: var(--border-thin) solid #475569;
-  transition: background-color 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    transform 0.2s var(--ease-out);
 }
 
 .hub-pill:hover {
@@ -414,7 +440,10 @@ img, svg, canvas, video {
   font-weight: 600;
   cursor: pointer;
   font-size: 0.84rem;
-  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), transform 0.15s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    color 0.2s var(--ease-out),
+    transform 0.15s var(--ease-out);
 }
 
 .lang-btn[aria-current="true"],
@@ -441,7 +470,10 @@ img, svg, canvas, video {
   align-items: center;
   gap: 6px;
   font-size: 0.85rem;
-  transition: background-color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), transform 0.15s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    border-color 0.2s var(--ease-out),
+    transform 0.15s var(--ease-out);
 }
 
 .theme-toggle-btn:hover {
@@ -467,7 +499,9 @@ img, svg, canvas, video {
   align-items: center;
   gap: 6px;
   font-size: 0.85rem;
-  transition: background-color 0.2s var(--ease-out), transform 0.15s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    transform 0.15s var(--ease-out);
 }
 
 .a11y-toggle-btn:hover {
@@ -478,7 +512,9 @@ img, svg, canvas, video {
   display: grid;
   grid-template-rows: 0fr;
   opacity: 0;
-  transition: grid-template-rows 0.3s var(--ease-out), opacity 0.25s var(--ease-out);
+  transition:
+    grid-template-rows 0.3s var(--ease-out),
+    opacity 0.25s var(--ease-out);
   background: var(--bg-surface);
   border-bottom: 0 solid var(--border-color);
 }
@@ -511,7 +547,10 @@ img, svg, canvas, video {
   font-weight: 600;
   cursor: pointer;
   font-size: 0.88rem;
-  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    color 0.2s var(--ease-out),
+    border-color 0.2s var(--ease-out);
 }
 
 .a11y-control-btn[aria-pressed="true"] {
@@ -642,7 +681,9 @@ img, svg, canvas, video {
   justify-content: space-between;
   gap: 6px;
   width: 100%;
-  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    color 0.2s var(--ease-out);
 }
 
 .nav-chevron {
@@ -690,7 +731,9 @@ img, svg, canvas, video {
   text-decoration: none;
   border-radius: var(--radius-sm);
   font-weight: 500;
-  transition: background-color 0.18s var(--ease-out), transform 0.18s var(--ease-out);
+  transition:
+    background-color 0.18s var(--ease-out),
+    transform 0.18s var(--ease-out);
 }
 
 .dropdown-menu a:hover {
@@ -735,7 +778,11 @@ img, svg, canvas, video {
   text-decoration: none;
   cursor: pointer;
   border: var(--border-med) solid transparent;
-  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), transform 0.15s var(--ease-out), box-shadow 0.2s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    color 0.2s var(--ease-out),
+    transform 0.15s var(--ease-out),
+    box-shadow 0.2s var(--ease-out);
 }
 
 .btn:hover {
@@ -778,9 +825,9 @@ img, svg, canvas, video {
   border-color: var(--accent-gold-hover);
 }
 
-/* Hero fonu: Harvard crimson ve UNEC navy arasinda yumusaq kecid */
+/* Hero fonu: qara, kosmik mavi ve derin yasil tonlarin kecidi */
 .hero {
-  background: linear-gradient(135deg, #071930 0%, #0b2545 62%, #4a1220 100%);
+  background: linear-gradient(135deg, #050811 0%, #0b1d45 58%, #0d3b3e 100%);
   color: var(--text-on-dark);
   padding: 60px 0 54px;
   border-bottom: var(--border-accent) solid var(--accent-gold);
@@ -845,7 +892,9 @@ img, svg, canvas, video {
   border-left: var(--border-accent) solid var(--accent-gold);
   border-radius: var(--radius-md);
   padding: 18px 20px;
-  transition: background-color 0.22s var(--ease-out), transform 0.22s var(--ease-out);
+  transition:
+    background-color 0.22s var(--ease-out),
+    transform 0.22s var(--ease-out);
 }
 
 .ada-callout-card:hover {
@@ -899,7 +948,9 @@ img, svg, canvas, video {
   padding: 18px 14px;
   text-align: center;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+  transition:
+    transform 0.25s var(--ease-out),
+    box-shadow 0.25s var(--ease-out);
 }
 
 .stat-card:hover {
@@ -997,7 +1048,9 @@ img, svg, canvas, video {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  transition: transform 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out);
+  transition:
+    transform 0.22s var(--ease-out),
+    box-shadow 0.22s var(--ease-out);
 }
 
 .harvard-story-item:hover {
@@ -1106,13 +1159,13 @@ img, svg, canvas, video {
 }
 
 .audit-panel-before {
-  background: rgba(139, 30, 47, 0.25);
-  border-left: var(--border-accent) solid #f87171;
+  background: rgba(9, 9, 11, 0.55);
+  border-left: var(--border-accent) solid #94a3b8;
 }
 
 .audit-panel-after {
-  background: rgba(20, 83, 45, 0.3);
-  border-left: var(--border-accent) solid #4ade80;
+  background: rgba(16, 185, 129, 0.16);
+  border-left: var(--border-accent) solid #34d399;
 }
 
 .audit-panel-label {
@@ -1143,7 +1196,10 @@ img, svg, canvas, video {
   cursor: pointer;
   text-align: left;
   min-height: 48px;
-  transition: background-color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), transform 0.18s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    border-color 0.2s var(--ease-out),
+    transform 0.18s var(--ease-out);
 }
 
 .video-thumb-btn:hover {
@@ -1188,7 +1244,11 @@ img, svg, canvas, video {
   font-family: inherit;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), transform 0.15s var(--ease-out);
+  transition:
+    background-color 0.2s var(--ease-out),
+    color 0.2s var(--ease-out),
+    border-color 0.2s var(--ease-out),
+    transform 0.15s var(--ease-out);
 }
 
 .filter-btn[aria-pressed="true"],
@@ -1218,7 +1278,10 @@ img, svg, canvas, video {
   justify-content: space-between;
   gap: 14px;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
+  transition:
+    transform 0.25s var(--ease-out),
+    box-shadow 0.25s var(--ease-out),
+    border-color 0.25s var(--ease-out);
 }
 
 .card:hover {
@@ -1266,7 +1329,9 @@ img, svg, canvas, video {
   color: var(--accent-primary);
   text-decoration: underline;
   text-underline-offset: 3px;
-  transition: color 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+  transition:
+    color 0.2s var(--ease-out),
+    transform 0.2s var(--ease-out);
 }
 
 .card-link:hover {
@@ -1292,7 +1357,9 @@ img, svg, canvas, video {
   border-radius: var(--radius-md);
   padding: 16px;
   align-items: center;
-  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+  transition:
+    transform 0.25s var(--ease-out),
+    box-shadow 0.25s var(--ease-out);
 }
 
 .event-item:hover {
@@ -1344,7 +1411,11 @@ img, svg, canvas, video {
   font-size: 0.9rem;
   text-align: center;
   text-decoration: none;
-  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out), border-color 0.25s var(--ease-out), background-color 0.25s var(--ease-out);
+  transition:
+    transform 0.25s var(--ease-out),
+    box-shadow 0.25s var(--ease-out),
+    border-color 0.25s var(--ease-out),
+    background-color 0.25s var(--ease-out);
 }
 
 .partner-logo-img {
@@ -1509,8 +1580,6 @@ img, svg, canvas, video {
     padding: 14px 20px 18px;
     flex-direction: column;
     align-items: stretch;
-    max-height: calc(100vh - 68px);
-    overflow-y: auto;
     box-shadow: var(--shadow-md);
   }
 
@@ -1609,15 +1678,13 @@ img, svg, canvas, video {
   }
 
   .filter-bar {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding-bottom: 6px;
-    -webkit-overflow-scrolling: touch;
+    flex-wrap: wrap;
+    gap: 8px;
   }
 
   .filter-btn {
-    white-space: nowrap;
-    flex-shrink: 0;
+    flex: 1 1 auto;
+    text-align: center;
   }
 
   .cards-grid,

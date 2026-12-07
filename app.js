@@ -1,8 +1,10 @@
 (() => {
   'use strict';
 
+  // React 18 UMD versiyasi burda islenir, build step-e ehtiyac qalmasin deye bele qurduq
   const { createElement: h, useState, useEffect, useRef, useMemo } = React;
 
+  // Terjumeler burda saxlanilir, default dil ingiliscedi (en). Yeni dil elave etmek lazim olsa bura artir
   const I18N = {
     en: {
       page_title: 'UNEC | Azerbaijan State University of Economics',
@@ -522,6 +524,7 @@
     { id: 'students', target: 20000, suffix: '', formatComma: true, labelKey: 'stat_students' }
   ];
 
+  // Evvelki UNEC saytinin (unec.edu.az/az) auditden cixan 8 esas problemi - slayder bunu gosterir
   const AUDIT_SLIDES_DATA = [
     {
       id: 'p1',
@@ -1002,6 +1005,7 @@
     return [ref, visible];
   };
 
+  // Saytin asagi hissesine dusende reqemler yavas-yavas sayir, reduce motion aciqdisa birbasa yazir
   const useCountUp = (target, active, reducedMotion) => {
     const [value, setValue] = useState(reducedMotion ? target : 0);
 
@@ -1060,6 +1064,7 @@
       return saved && I18N[saved] ? saved : 'en';
     })();
 
+    // Tema ve elcatanliq ayarlari localStorage-da qalir ki sehife yenilenende itmesin
     const [lang, setLang] = useState(initialLang);
     const [theme, setTheme] = useState(() => (localStorage.getItem('unec_theme') === 'dark' ? 'dark' : 'light'));
     const [a11yOpen, setA11yOpen] = useState(false);

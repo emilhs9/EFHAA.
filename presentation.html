@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Team 11 — Final Presentation (PDF Slider)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script>
     if (localStorage.getItem('unec_theme') === 'dark') {
@@ -105,7 +108,11 @@
       gap: 10px;
       overflow-x: auto;
       padding: 10px 4px;
-      scrollbar-width: thin;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .thumbs-strip::-webkit-scrollbar {
+      display: none;
     }
     .thumb-btn {
       flex: 0 0 auto;
